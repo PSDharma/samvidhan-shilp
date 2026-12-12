@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self' https://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta name="theme-color" content="#0b132b" />
+  <meta name="description" content="Samvidhan Shilp AI v2.0 JUDICIAL PRO — 5-Pass Adversarial Indian Constitutional & Citizen Rights Engine (BNS/BNSS/BSA + Landmark SC Precedents + Offline SOS Vault)" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Samvidhan Shilp" />
+
+  <title>સંવિધાન શિલ્પ — Samvidhan Shilp AI v2.0 JUDICIAL PRO</title>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+
+  <style>
+    :root {
+      --bg: #070c18;
+      --bg-card: #10192d;
+      --bg-elevated: #17233f;
+      --bg-input: #0a1020;
+      --border: #243458;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --gold: #f59e0b;
+      --gold-bright: #fbbf24;
+      --gold-soft: rgba(245, 158, 11, 0.14);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --crimson: #ef4444;
+      --crimson-soft: rgba(239, 68, 68, 0.16);
+      --blue: #3b82f6;
+      --blue-soft: rgba(59, 130, 246, 0.15);
+      --radius: 14px;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Gujarati", "Noto Sans Devanagari", sans-serif;
+      background:
+        radial-gradient(circle at 12% -6%, rgba(245, 158, 11, 0.10) 0%, transparent 42%),
+        radial-gradient(circle at 92% 4%, rgba(59, 130, 246, 0.10) 0%, transparent 40%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.58;
+      padding-bottom: 92px;
+      min-height: 100vh;
+    }
+
+    .sys-banner {
+      display: none;
+      background: linear-gradient(90deg, #1e3a8a, #1d4ed8);
+      color: #fff;
+      padding: 9px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .sys-banner.show { display: flex; }
+    .sys-banner button {
+      background: #fbbf24;
+      color: #0b132b;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-weight: 800;
+      font-size: 12px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 12, 24, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #fbbf24, #b45309);
+      display: grid;
+      place-items: center;
+      font-size: 19px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.28);
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .ver-pill {
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: var(--gold-bright);
+    }
+    .brand small {
+      display: block;
+      font-size: 10.5px;
+      color: var(--muted);
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .status-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--emerald-soft);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    .status-pill.offline {
+      background: var(--crimson-soft);
+      color: #fca5a5;
+      border-color: rgba(239, 68, 68, 0.45);
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+    .icon-btn {
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 9px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .icon-btn.danger-mini {
+      background: var(--crimson-soft);
+      border-color: rgba(239, 68, 68, 0.4);
+      color: #fecaca;
+    }
+
+    .container { max-width: 780px; margin: 0 auto; padding: 13px; }
+    .tab-view { display: none; animation: fadeIn 0.2s ease-out; }
+    .tab-view.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 13px;
+      box-shadow: var(--shadow);
+    }
+    .card-title {
+      font-size: 14px;
+      font-weight: 800;
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .chips {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      flex: 0 0 auto;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .chip:active { border-color: var(--gold); color: var(--gold-bright); }
+
+    .row { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+    select, input[type="text"], input[type="url"], input[type="password"], textarea {
+      width: 100%;
+      background: var(--bg-input);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 12px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+    }
+    select:focus, input:focus, textarea:focus { border-color: var(--gold); }
+    textarea { min-height: 112px; resize: vertical; }
+
+    .textarea-wrap { position: relative; }
+    .dictate-btn {
+      position: absolute;
+      right: 9px;
+      bottom: 10px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--gold-bright);
+      border-radius: 9px;
+      padding: 6px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .dictate-btn.listening {
+      background: var(--crimson-soft);
+      border-color: var(--crimson);
+      color: #fecaca;
+      animation: pulse 1.1s infinite;
+    }
+
+    .media-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+      margin: 10px 0;
+    }
+    @media (max-width: 420px) { .media-bar { grid-template-columns: repeat(2, 1fr); } }
+    .media-btn {
+      background: var(--bg-elevated);
+      border: 1px dashed #3b4f7d;
+      color: var(--text);
+      border-radius: 11px;
+      padding: 9px 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      text-align: center;
+    }
+    .media-btn.recording {
+      background: var(--crimson-soft);
+      border-color: var(--crimson);
+      color: #fecaca;
+      animation: pulse 1.1s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+
+    .att-list { display: flex; flex-direction: column; gap: 7px; margin-bottom: 10px; }
+    .att-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--blue-soft);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #dbeafe;
+      padding: 7px 10px;
+      border-radius: 11px;
+      font-size: 12px;
+      flex-wrap: wrap;
+    }
+    .att-card audio { height: 28px; max-width: 190px; }
+    .att-card img.thumb { width: 34px; height: 34px; object-fit: cover; border-radius: 6px; border: 1px solid var(--border); }
+    .att-rm {
+      background: var(--crimson-soft);
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      color: #fecaca;
+      border-radius: 7px;
+      padding: 3px 8px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .payload-meter { font-size: 11px; color: var(--muted); margin-bottom: 8px; display: none; }
+
+    .btn-primary {
+      width: 100%;
+      background: linear-gradient(135deg, #fbbf24, #d97706);
+      color: #070c18;
+      border: none;
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-secondary {
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-emerald {
+      background: var(--emerald-soft);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-danger {
+      background: var(--crimson-soft);
+      color: #fecaca;
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .loader-box {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .loader-box.show { display: block; }
+    .pass-step { font-size: 12.5px; color: var(--muted); padding: 4px 0; display: flex; align-items: center; gap: 8px; }
+    .pass-step.active { color: var(--gold-bright); font-weight: 700; }
+    .pass-step.done { color: #6ee7b7; }
+
+    .sos-banner {
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.26), rgba(153, 27, 27, 0.38));
+      border: 1px solid var(--crimson);
+      border-radius: var(--radius);
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .sos-banner h3 { margin: 0 0 8px; color: #fecaca; font-size: 15px; }
+    .helpline-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .call-btn {
+      text-decoration: none;
+      background: var(--crimson);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .meta-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .badge.verified { background: var(--emerald-soft); border-color: rgba(16, 185, 129, 0.4); color: #6ee7b7; }
+    .badge.warn { background: var(--gold-soft); border-color: rgba(245, 158, 11, 0.4); color: #fde68a; }
+
+    .defect-box {
+      background: var(--gold-soft);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      border-radius: 11px;
+      padding: 12px;
+      margin-bottom: 12px;
+      font-size: 13px;
+    }
+
+    .md-output { font-size: 14.5px; line-height: 1.66; word-wrap: break-word; }
+    .md-output h2, .md-output h3, .md-output h4 {
+      color: var(--gold-bright);
+      margin: 16px 0 8px;
+      font-size: 15.5px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    .md-output ul, .md-output ol { padding-left: 20px; margin: 6px 0 10px; }
+    .md-output li { margin-bottom: 5px; }
+    .md-output hr { border: none; border-top: 1px solid var(--border); margin: 14px 0; }
+    .md-output blockquote {
+      margin: 10px 0;
+      padding: 10px 12px;
+      border-left: 3px solid var(--gold);
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 0 8px 8px 0;
+    }
+    .md-output pre {
+      background: #060a14;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      color: #e2e8f0;
+    }
+    .md-output table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 12.5px; }
+    .md-output th, .md-output td { border: 1px solid var(--border); padding: 7px 8px; text-align: left; }
+    .md-output th { background: var(--bg-elevated); color: var(--gold-bright); }
+
+    details {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px 12px;
+      margin-top: 12px;
+    }
+    summary { cursor: pointer; font-weight: 700; font-size: 13px; color: #fca5a5; }
+
+    .draft-studio {
+      background: #0a1122;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      border-radius: 12px;
+      padding: 13px;
+      margin-top: 14px;
+    }
+    .draft-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 8px 0 10px; }
+    @media (max-width: 480px) { .draft-grid { grid-template-columns: 1fr; } }
+
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .helpline-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; margin-bottom: 12px; }
+    .hl-card {
+      text-decoration: none;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .hl-card strong { font-size: 17px; color: #fca5a5; }
+    .hl-card span { font-size: 11.5px; color: var(--muted); }
+
+    .playbook-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .playbook-card h3 { margin: 0 0 9px; font-size: 14.5px; color: var(--gold-bright); }
+    .do-list li { color: #a7f3d0; font-size: 13px; margin-bottom: 5px; }
+    .dont-list li { color: #fecaca; font-size: 13px; margin-bottom: 5px; }
+
+    .segment { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 10px; }
+    .seg-btn {
+      padding: 9px 6px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .seg-btn.active { background: var(--gold-soft); border-color: var(--gold); color: var(--gold-bright); }
+    .law-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px;
+      margin-bottom: 10px;
+    }
+    .law-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+    .law-code { font-size: 11.5px; font-weight: 800; color: var(--gold-bright); background: var(--gold-soft); padding: 3px 8px; border-radius: 6px; }
+    .law-item h4 { margin: 4px 0 6px; font-size: 14.5px; }
+    .law-item p { margin: 4px 0; font-size: 13px; color: #cbd5e1; }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(10, 16, 32, 0.97);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+    }
+    .nav-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      padding: 6px 2px;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      border-radius: 10px;
+    }
+    .nav-btn span.ico { font-size: 18px; }
+    .nav-btn.active { color: var(--gold-bright); background: var(--gold-soft); }
+
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(0, 0, 0, 0.76);
+      backdrop-filter: blur(4px);
+      padding: 16px;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 470px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal h2 { margin: 0 0 8px; font-size: 16px; color: var(--gold-bright); }
+    .modal label { display: block; font-size: 12px; color: var(--muted); margin: 10px 0 5px; font-weight: 700; }
+
+    .toast {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1e293b;
+      color: #fff;
+      border: 1px solid var(--gold);
+      padding: 9px 15px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      z-index: 120;
+      display: none;
+      max-width: 92%;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+    }
+
+    .disclaimer { font-size: 11.5px; color: var(--muted); text-align: center; padding: 6px 6px 14px; }
+
+    @media print {
+      .topbar, .bottom-nav, #intake-card, .action-bar, .disclaimer, .sys-banner, #historyCard { display: none !important; }
+      body { background: #fff; color: #000; padding: 0; }
+      .card, .draft-studio { border: none; background: #fff; color: #000; box-shadow: none; }
+      .md-output h2, .md-output h3, .md-output h4 { color: #000; border-color: #ccc; }
+      textarea { border: none; color: #000; background: #fff; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="swUpdateBanner" class="sys-banner">
+    <span>✨ Navu Samvidhan Shilp v2.0 Update ready che!</span>
+    <button id="swReloadBtn">Update Now</button>
+  </div>
+  <div id="installBanner" class="sys-banner" style="background:linear-gradient(90deg,#0f172a,#1e293b); border-bottom:1px solid var(--gold);">
+    <span>📲 Offline App tarike Phone ma Install karo</span>
+    <button id="installAppBtn">Install PWA</button>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">⚖️</div>
+      <div>
+        <h1>સંવિધાન શિલ્પ <span class="ver-pill">v2.0 JUDICIAL</span></h1>
+        <small>Judicial IRAC + SC Precedents • BNS/BNSS/BSA</small>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div id="netStatus" class="status-pill"><span class="dot"></span><span>Online</span></div>
+      <button class="icon-btn" id="openConfigBtn" title="Backend Setup">⚙️</button>
+      <button class="icon-btn danger-mini" id="panicWipeBtn" title="Panic Wipe Local Data">🧹</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ==================== TAB 1: 5-PASS JUDICIAL AI ADVISOR ==================== -->
+    <section id="tab-advisor" class="tab-view active">
+      <div id="configWarning" class="card" style="display:none; border-color: var(--gold); background: var(--gold-soft);">
+        <div class="card-title" style="color:#fde68a; margin-bottom:6px;">⚙️ Backend URL Connect Karo (1-Time Setup)</div>
+        <p style="margin:0 0 10px; font-size:13px;">5-Pass Judicial AI Analysis ane Live Vault Sync mate tamaru <strong>SAMVIDHAN-SHILP</strong> Supabase Project URL connect karo. Offline SOS, SC Rulings Vault ane Drafts internet vagar pan chale che.</p>
+        <button class="btn-primary" onclick="openConfigModal()">🔗 Connect SAMVIDHAN-SHILP Backend</button>
+      </div>
+
+      <div id="intake-card" class="card">
+        <div class="card-title">
+          <span>🛡️ Samasya Lakho athva Puravo Upload Karo</span>
+          <select id="stateSelect" style="width:auto; padding:6px 10px; font-size:12px;">
+            <option value="GUJARAT">Gujarat</option>
+            <option value="ALL_INDIA">All India</option>
+            <option value="MAHARASHTRA">Maharashtra</option>
+            <option value="RAJASTHAN">Rajasthan</option>
+            <option value="MADHYA PRADESH">Madhya Pradesh</option>
+            <option value="DELHI">Delhi</option>
+            <option value="UTTAR PRADESH">Uttar Pradesh</option>
+            <option value="KARNATAKA">Karnataka</option>
+            <option value="TAMIL NADU">Tamil Nadu</option>
+            <option value="WEST BENGAL">West Bengal</option>
+          </select>
+        </div>
+
+        <div class="chips">
+          <button class="chip" onclick="fillPreset('Police station ma mari FIR nondhta nathi ane ulta 41A/BNSS 35 notice vagar besadi rakhvani dhamki aape che.')">🚔 FIR / BNSS 35</button>
+          <button class="chip" onclick="fillPreset('Mane police ke court tarf thi notice/challan aavyu che. Hu photo/PDF upload karu chu — tema koi procedural defect che ke nahi te check karo.')">📄 Notice Forensic Scan</button>
+          <button class="chip" onclick="fillPreset('Mare sathe online cyber fraud thayu che ane bank mathi paisa kapai gaya che. 1930, bank freeze ane BSA 63 evidence mate turant shu karvu?')">💳 Cyber Fraud (1930)</button>
+          <button class="chip" onclick="fillPreset('Sarkari kacheri ma maru kam atkaavyu che ane mahiti aapti nathi. RTI Act Sec 6/7 ane grievance escalation kevi rite karvi?')">🏛️ RTI / Govt Delay</button>
+          <button class="chip" onclick="fillPreset('Gujarat ma mari kheti ni jamin ma 135D notice vagar khoti nondh padi che. Mamlatdar, Prant Adhikari ane Civil Court no kayo rasto sacho?')">🌾 7/12 &amp; 135D Land</button>
+          <button class="chip" onclick="fillPreset('Police maro mobile phone warrant ke seizure memo (BNSS 105 videography) vagar check karva/jabt karva mage che.')">📱 Phone Seizure Rights</button>
+        </div>
+
+        <div class="textarea-wrap">
+          <textarea id="queryInput" placeholder="Tamari paristhiti Gujarati, Gujlish, Hindi ke English ma lakho (athva niche 🗣️ Boline Lakho dabavo)..."></textarea>
+          <button type="button" id="dictateBtn" class="dictate-btn" onclick="toggleSpeechToText()">🗣️ Boline Lakho</button>
+        </div>
+
+        <input type="file" id="cameraInput" accept="image/*" capture="environment" style="display:none" />
+        <input type="file" id="galleryInput" accept="image/*" multiple style="display:none" />
+        <input type="file" id="pdfInput" accept="application/pdf" style="display:none" />
+
+        <div class="media-bar">
+          <button type="button" class="media-btn" onclick="document.getElementById('cameraInput').click()">
+            <span style="font-size:17px;">📷</span><span>Camera Photo</span>
+          </button>
+          <button type="button" class="media-btn" onclick="document.getElementById('galleryInput').click()">
+            <span style="font-size:17px;">🖼️</span><span>Gallery / Chat</span>
+          </button>
+          <button type="button" class="media-btn" onclick="document.getElementById('pdfInput').click()">
+            <span style="font-size:17px;">📄</span><span>PDF Notice</span>
+          </button>
+          <button type="button" class="media-btn" id="voiceBtn" onclick="toggleVoiceRecording()">
+            <span style="font-size:17px;">🎙️</span><span id="voiceLabel">Audio Proof</span>
+          </button>
+        </div>
+
+        <div id="payloadMeter" class="payload-meter"></div>
+        <div id="attList" class="att-list"></div>
+
+        <button id="analyzeBtn" class="btn-primary" onclick="runAnalysis()">
+          <span>⚖️ 5-Pass Judicial Legal Analysis</span>
+        </button>
+      </div>
+
+      <div id="loaderBox" class="loader-box">
+        <div class="card-title" style="color:var(--gold-bright); margin-bottom:6px;">
+          <span>🧠 5-Pass Judicial Adversarial Engine Chale Che...</span>
+          <span id="elapsedTimer" class="badge warn">0s</span>
+        </div>
+        <div class="pass-step" id="p1">⏳ Pass 1: Forensic Fact, Temporal Cutoff (BNSS 531) &amp; Defect Scan</div>
+        <div class="pass-step" id="p2">⏳ Pass 2: 4D Graph Retrieval (Constitution + Statutes + SC Rulings + Forums)</div>
+        <div class="pass-step" id="p3">⏳ Pass 3: Bench &amp; Opposing Counsel Red-Team Stress Test</div>
+        <div class="pass-step" id="p4">⏳ Pass 4: Judicial IRAC Strategy &amp; Formal Draft Synthesis</div>
+        <div class="pass-step" id="p5">⏳ Pass 5: Statutory + Precedent Hallucination Firewall Audit</div>
+        <div style="margin-top:10px; text-align:right;">
+          <button type="button" class="btn-danger" onclick="cancelActiveAnalysis()">✖ Cancel Request</button>
+        </div>
+      </div>
+
+      <div id="resultContainer" style="display:none;"></div>
+
+      <div id="historyCard" class="card" style="display:none;">
+        <div class="card-title">
+          <span>🕒 Tamaru Local Case Vault (Device Only)</span>
+          <button class="btn-danger" style="padding:5px 9px; font-size:11px;" onclick="clearHistory()">🗑️ Wipe</button>
+        </div>
+        <div id="historyList"></div>
+      </div>
+
+      <p class="disclaimer">
+        Samvidhan Shilp nagrik kayda jagruti mate nu AI sadhan che — court filing athva gambhir kes ma qualified advocate ke Free Legal Aid (<strong>DLSA 15100</strong>) ni salah jarur levi.
+      </p>
+    </section>
+
+    <!-- ==================== TAB 2: OFFLINE EMERGENCY SOS ==================== -->
+    <section id="tab-sos" class="tab-view">
+      <div class="card" style="border-color: rgba(239,68,68,0.5);">
+        <div class="card-title">
+          <span style="color:#fecaca;">🚨 One-Tap Emergency Helplines (Offline Ready)</span>
+          <button class="btn-secondary" onclick="syncVaultFromBackend(true)">🔄 Sync Live DB</button>
+        </div>
+        <div class="helpline-grid">
+          <a class="hl-card" href="tel:112"><strong>📞 112</strong><span>Police / Emergency All-in-One</span></a>
+          <a class="hl-card" href="tel:108"><strong>🚑 108</strong><span>Emergency Ambulance (EMS)</span></a>
+          <a class="hl-card" href="tel:181"><strong>👩 181</strong><span>Abhayam Women Helpline</span></a>
+          <a class="hl-card" href="tel:1930"><strong>💳 1930</strong><span>Cyber Crime Fraud Freeze</span></a>
+          <a class="hl-card" href="tel:15100"><strong>⚖️ 15100</strong><span>NALSA / DLSA Free Advocate</span></a>
+          <a class="hl-card" href="tel:1064"><strong>🏛️ 1064</strong><span>Anti-Corruption Bureau (ACB)</span></a>
+        </div>
+        <div class="row" style="margin-bottom:6px;">
+          <button class="btn-danger" style="flex:1;" onclick="shareEmergencyLocation()">📍 Share My Live GPS via WhatsApp (SOS)</button>
+        </div>
+        <div id="vaultSyncMeta" style="font-size:11.5px; color:var(--muted);"></div>
+      </div>
+      <div id="playbooksContainer"></div>
+    </section>
+
+    <!-- ==================== TAB 3: OFFLINE LAW & SC RULINGS VAULT ==================== -->
+    <section id="tab-vault" class="tab-view">
+      <div class="card">
+        <div class="card-title">
+          <span>📚 Offline Bandharan, Kayda &amp; SC Rulings Vault</span>
+          <button class="btn-secondary" onclick="syncVaultFromBackend(true)">🔄 Update DB</button>
+        </div>
+        <div class="segment">
+          <button id="segLaws" class="seg-btn active" onclick="switchVaultMode('laws')">⚖️ Laws</button>
+          <button id="segPrecedents" class="seg-btn" onclick="switchVaultMode('precedents')">🏛️ SC Rulings</button>
+          <button id="segCrosswalk" class="seg-btn" onclick="switchVaultMode('crosswalk')">🔀 Crosswalk</button>
+        </div>
+        <input type="text" id="vaultSearch" placeholder="Search: 41A, 420, 531, 135D, Arnesh Kumar, Lalita Kumari, CCTV, FIR..." oninput="renderVault()" />
+        <div id="vaultCountMeta" style="font-size:11.5px; color:var(--muted); margin-top:6px;"></div>
+      </div>
+      <div id="vaultList"></div>
+    </section>
+
+    <!-- ==================== TAB 4: OFFLINE FORMAL DRAFTS STUDIO ==================== -->
+    <section id="tab-drafts" class="tab-view">
+      <div class="card">
+        <div class="card-title">
+          <span>📝 Offline Formal Application Generator</span>
+          <span class="badge verified">Zero-Internet Ready</span>
+        </div>
+        <p style="font-size:12.5px; color:var(--muted); margin:0 0 10px;">
+          Niche thi template pasand karo, tamari vigato bharo ane 1 tap ma ready-to-send arji Copy / WhatsApp / PDF print kari lo.
+        </p>
+
+        <label style="display:block; font-size:12px; color:var(--muted); font-weight:700; margin-bottom:5px;">Select Formal Draft Template</label>
+        <select id="draftTemplateSelect" onchange="buildOfflineDraft()">
+          <option value="sp_fir">1. SP / DSP ne FIR Nondhva Mate Arji (BNSS Sec 173(4))</option>
+          <option value="rti_app">2. RTI Act 2005 Sec 6(1) Mahiti Adhikar Arji (Gujarat)</option>
+          <option value="cyber_bank">3. Cyber Fraud — Bank Manager ne Account/Lien Freeze Arji</option>
+          <option value="police_harass">4. Police Gairkayde Herangati / CCTV Preservation Arji (Paramvir Singh Saini)</option>
+        </select>
+
+        <div class="draft-grid" style="margin-top:10px;">
+          <input type="text" id="dfName" placeholder="Tamaru Puru Naam" oninput="buildOfflineDraft()" />
+          <input type="text" id="dfPhone" placeholder="Mobile Number" oninput="buildOfflineDraft()" />
+          <input type="text" id="dfPlace" placeholder="Shaher / Jillo (e.g., Anand, Gujarat)" oninput="buildOfflineDraft()" />
+          <input type="text" id="dfAuthority" placeholder="Kacheri / Police Station / Bank Naam" oninput="buildOfflineDraft()" />
+        </div>
+        <textarea id="dfDetails" style="min-height:74px; margin-bottom:10px;" placeholder="Ghatna ni tunk vigat (tarikh, samay, rakam ke mukhya muddo)..." oninput="buildOfflineDraft()"></textarea>
+
+        <label style="display:block; font-size:12px; color:#6ee7b7; font-weight:700; margin-bottom:5px;">Generated Formal Draft (Editable)</label>
+        <textarea id="draftOutputBox" style="min-height:240px; font-family:inherit; line-height:1.6;"></textarea>
+
+        <div class="action-bar">
+          <button class="btn-emerald" onclick="copyOfflineDraft()">📋 Copy Draft</button>
+          <button class="btn-secondary" onclick="shareOfflineDraftWA()">💬 WhatsApp Share</button>
+          <button class="btn-secondary" onclick="printOfflineDraft()">🖨️ Print / Save PDF</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-tab="tab-advisor" onclick="switchTab('tab-advisor', this)">
+      <span class="ico">⚖️</span><span>AI Advisor</span>
+    </button>
+    <button class="nav-btn" data-tab="tab-sos" onclick="switchTab('tab-sos', this)">
+      <span class="ico">🚨</span><span>Offline SOS</span>
+    </button>
+    <button class="nav-btn" data-tab="tab-vault" onclick="switchTab('tab-vault', this)">
+      <span class="ico">📚</span><span>Law Vault</span>
+    </button>
+    <button class="nav-btn" data-tab="tab-drafts" onclick="switchTab('tab-drafts', this)">
+      <span class="ico">📝</span><span>Drafts</span>
+    </button>
+  </nav>
+
+  <div id="configModal" class="modal-backdrop">
+    <div class="modal">
+      <h2>⚙️ SAMVIDHAN-SHILP Backend Setup</h2>
+      <p style="margin:0 0 8px; font-size:12.5px; color:var(--muted);">
+        Tamara Supabase <strong>SAMVIDHAN-SHILP</strong> project no URL ahi save karo. Ek vaar save karya pachi device ma permanent rehse.
+      </p>
+      <label for="cfgUrl">Supabase Project URL</label>
+      <input type="url" id="cfgUrl" placeholder="https://xxxxxxxxxxxx.supabase.co" />
+
+      <label for="cfgKey">Supabase Anon / Publishable Key (Optional if Verify JWT is OFF)</label>
+      <input type="password" id="cfgKey" placeholder="eyJhbGciOi... (optional)" />
+
+      <div id="connTestStatus" style="font-size:12px; margin-top:10px; min-height:18px;"></div>
+
+      <div class="row" style="margin-top:12px; justify-content:space-between;">
+        <button class="btn-emerald" onclick="testBackendConnection()">🔌 Test Live Connection</button>
+        <div style="display:flex; gap:8px;">
+          <button class="btn-secondary" onclick="closeConfigModal()">Cancel</button>
+          <button class="btn-primary" style="width:auto; padding:9px 15px;" onclick="saveConfig()">Save &amp; Sync</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    'use strict';
+
+    const DEFAULT_SUPABASE_URL = ""; // Optional: pre-fill https://your-ref.supabase.co before public launch
+    const DEFAULT_SUPABASE_ANON_KEY = "";
+    const EDGE_FUNCTION_SLUG = "samvidhan-brain";
+    const MAX_TOTAL_PAYLOAD_BYTES = 3.2 * 1024 * 1024;
+
+    const BUILTIN_PLAYBOOKS = [
+      {
+        crisis_code: "ILLEGAL_DETENTION",
+        crisis_title_gu: "🚨 ગેરકાયદે અટકાયત / પોલીસ સ્ટેશન કટોકટી",
+        immediate_actions_gu: [
+          "શાંત રહો — ધરપકડનું સ્પષ્ટ કારણ (Grounds of Arrest) લેખિતમાં પૂછો (Article 22 & BNSS Sec 47).",
+          "7 વર્ષથી ઓછી સજાવાળા ગુનામાં સીધી ધરપકડ પહેલા BNSS Section 35 (જૂની 41A) હાજરી નોટિસનો હક જણાવો.",
+          "પરિવાર કે વિશ્વાસુ વ્યક્તિને તાત્કાલિક જાણ કરવાનો (BNSS Sec 48) અને મેડિકલ તપાસનો હક માંગો.",
+          "24 કલાકની અંદર મેજિસ્ટ્રેટ સમક્ષ રજૂ કરાવવાનો બંધારણીય હક છે (Article 22(2))."
+        ],
+        do_not_do_gu: [
+          "ખાલી કાગળ કે વાંચ્યા વગર કોઈ નિવેદન પર સહી ક્યારેય ન કરો.",
+          "પોલીસ સાથે ગાળાગાળી કે શારીરિક અવરોધ ન કરો — શાંતિપૂર્ણ કાયદેસર રજૂઆત જ શ્રેષ્ઠ બચાવ છે."
+        ],
+        linked_sections: ["COI: Art 22", "BNSS_2023: Sec 35", "BNSS_2023: Sec 47", "BNSS_2023: Sec 48", "GUJ_POLICE_1951: Sec 147"]
+      },
+      {
+        crisis_code: "CYBER_FRAUD",
+        crisis_title_gu: "💳 ઓનલાઇન સાયબર ફ્રોડ / બેંકમાંથી પૈસા કપાય ત્યારે",
+        immediate_actions_gu: [
+          "ગોલ્ડન અવર (1-2 કલાક) માં તરત 1930 પર કોલ કરો અને cybercrime.gov.in પર ટ્રાન્ઝેક્શન ID સાથે ફરિયાદ નોંધાવો.",
+          "બેંક એપ/હેલ્પલાઇનથી કાર્ડ અને UPI તરત બ્લોક કરાવો અને લિખિત ફરિયાદ નંબર મેળવો.",
+          "UTR નંબર, બેંક SMS, કોલ લોગ અને WhatsApp ચેટ મૂળ સ્વરૂપમાં સાચવી રાખો (BSA Sec 63)."
+        ],
+        do_not_do_gu: [
+          "કોઈ અજાણી APK, રિમોટ સ્ક્રીન-શેરિંગ એપ કે OTP કોઈને પણ ન આપો.",
+          "ફ્રોડના SMS કે ચેટ ડિલીટ ન કરો."
+        ],
+        linked_sections: ["BSA_2023: Sec 63", "BNS_2023: Sec 318", "IT_ACT: Sec 66D"]
+      },
+      {
+        crisis_code: "ROAD_ACCIDENT_HOSPITAL",
+        crisis_title_gu: "🚑 રોડ અકસ્માત / હોસ્પિટલ સારવારનો ઇનકાર",
+        immediate_actions_gu: [
+          "108 એમ્બ્યુલન્સને તરત કોલ કરો — Good Samaritan Law (MV Act Sec 134A) હેઠળ મદદ કરનાર નાગરિકને પોલીસ હેરાન કરી શકે નહીં.",
+          "Article 21 મુજબ કટોકટીમાં જીવનરક્ષક પ્રાથમિક સારવાર આપવાની હોસ્પિટલની બંધારણીય ફરજ છે.",
+          "સારવારની ના પાડે તો સમય, હોસ્પિટલનું નામ અને જવાબદાર વ્યક્તિની નોંધ / વિડિયો પુરાવો રાખો."
+        ],
+        do_not_do_gu: [
+          "ગંભીર ઇજાગ્રસ્તને બિનજરૂરી રીતે હલાવો નહીં, 108 EMT સ્ટાફનું માર્ગદર્શન લો."
+        ],
+        linked_sections: ["COI: Art 21", "MV_ACT: Sec 134A"]
+      },
+      {
+        crisis_code: "WOMEN_SAFETY_181",
+        crisis_title_gu: "👩 મહિલા સુરક્ષા / ઘરેલુ હિંસા / પજવણી",
+        immediate_actions_gu: [
+          "તાત્કાલિક 181 અભયમ્ મહિલા હેલ્પલાઇન અથવા 112 પર કોલ કરો.",
+          "કોઈપણ પોલીસ સ્ટેશનમાં Zero FIR (BNSS Sec 173) નોંધાવવાનો અને મહિલા પોલીસ અધિકારીને નિવેદન આપવાનો હક છે.",
+          "સૂર્યાસ્ત પછી અને સૂર્યોદય પહેલા અપવાદરૂપ મેજિસ્ટ્રેટ મંજૂરી વગર મહિલાની ધરપકડ થઈ શકે નહીં (BNSS Sec 43(5))."
+        ],
+        do_not_do_gu: [
+          "ઈજા કે ધમકીના મેડિકલ/ડિજિટલ પુરાવા નાશ ન થવા દો."
+        ],
+        linked_sections: ["BNSS_2023: Sec 43(5)", "BNSS_2023: Sec 173", "BNS_2023: Sec 74/78/85"]
+      },
+      {
+        crisis_code: "PHONE_SEARCH_SEIZURE",
+        crisis_title_gu: "📱 મોબાઇલ તપાસ / ગેરકાયદે સર્ચ અને જપ્તી",
+        immediate_actions_gu: [
+          "સર્ચ કે જપ્તી માટે અધિકારીની ઓળખ અને કાયદેસર કારણ/વોરંટ પૂછો.",
+          "BNSS Section 105 મુજબ સર્ચ અને જપ્તી પ્રક્રિયાનું ઓડિયો-વિડિયો રેકોર્ડિંગ અને Seizure Memo આપવી ફરજિયાત છે.",
+          "Article 20(3) મુજબ પોતાની વિરુદ્ધ બળજબરીથી સાક્ષી બનવા દબાણ કરી શકાય નહીં."
+        ],
+        do_not_do_gu: [
+          "જપ્તી યાદી (Seizure Memo) ની નકલ લીધા વગર કોઈ વસ્તુ કે મોબાઇલ આપ્યાની સહી ન કરો."
+        ],
+        linked_sections: ["COI: Art 20(3)", "COI: Art 21", "BNSS_2023: Sec 105"]
+      },
+      {
+        crisis_code: "RTI_BRIBE_GOVT",
+        crisis_title_gu: "🏛️ સરકારી કચેરીમાં લાંચની માંગણી / કામ અટકાવવું",
+        immediate_actions_gu: [
+          "લાંચની માંગણી થાય તો સીધા ગુજરાત ACB ટોલ-ફ્રી નંબર 1064 પર ગુપ્ત ફરિયાદ કરો.",
+          "અટકેલી ફાઈલની સ્ટેટસ જાણવા RTI Act Sec 6(1) હેઠળ લેખિત અરજી કરો (30 દિવસ; જીવન/સ્વતંત્રતા માટે 48 કલાક).",
+          "તમામ અરજીઓની Inward રસીદ અચૂક મેળવો."
+        ],
+        do_not_do_gu: [
+          "મૌખિક ખાતરી પર વિશ્વાસ ન રાખો — હંમેશા તારીખવાળી લેખિત રસીદ રાખો."
+        ],
+        linked_sections: ["RTI_ACT_2005: Sec 6(1)", "RTI_ACT_2005: Sec 7(1)", "PC_ACT: Sec 7"]
+      }
+    ];
+
+    const BUILTIN_LAWS = [
+      { jurisdiction_level: "CONSTITUTION", state_name: "ALL_INDIA", act_short_name: "COI", section_or_article: "Article 14", title_en: "Equality before Law", title_gu: "કાયદા સમક્ષ સમાનતા", citizen_meaning_gu: "રાજ્ય કોઈપણ વ્યક્તિને કાયદા સમક્ષ સમાનતાથી વંચિત રાખી શકે નહીં — સરકારી મનસ્વી નિર્ણય સામે કવચ.", practical_rights_gu: "ભેદભાવ કે મનસ્વી આદેશ સામે હાઈકોર્ટ (Art 226) માં પડકારી શકાય." },
+      { jurisdiction_level: "CONSTITUTION", state_name: "ALL_INDIA", act_short_name: "COI", section_or_article: "Article 20(3)", title_en: "Protection against Self-Incrimination", title_gu: "પોતાની વિરુદ્ધ બળજબરીથી સાક્ષી બનવા સામે રક્ષણ", citizen_meaning_gu: "કોઈપણ વ્યક્તિને પોતાની જ વિરુદ્ધ કબૂલાત કરવા દબાણ કરી શકાય નહીં.", practical_rights_gu: "પોલીસ કસ્ટડીમાં દબાણ હેઠળની કબૂલાત કોર્ટમાં માન્ય નથી." },
+      { jurisdiction_level: "CONSTITUTION", state_name: "ALL_INDIA", act_short_name: "COI", section_or_article: "Article 21", title_en: "Protection of Life and Personal Liberty", title_gu: "જીવન અને વ્યક્તિગત સ્વતંત્રતાનું રક્ષણ", citizen_meaning_gu: "કાયદા દ્વારા સ્થાપિત ન્યાયી પ્રક્રિયા સિવાય જીવન, પ્રાઇવસી કે સ્વતંત્રતા છીનવી શકાય નહીં.", practical_rights_gu: "હાઈકોર્ટ (Art 226) કે સુપ્રીમ કોર્ટ (Art 32) માં સીધી રિટ." },
+      { jurisdiction_level: "CONSTITUTION", state_name: "ALL_INDIA", act_short_name: "COI", section_or_article: "Article 22", title_en: "Protection against Arrest and Detention", title_gu: "ધરપકડ અને અટકાયત સામે રક્ષણ", citizen_meaning_gu: "ધરપકડનું કારણ જાણવાનો, પસંદગીના વકીલ રાખવાનો અને 24 કલાકમાં મેજિસ્ટ્રેટ સમક્ષ રજૂ થવાનો મૂળભૂત હક.", practical_rights_gu: "24 કલાકથી વધુ ગેરકાયદે અટકાયત પર Habeas Corpus રિટનો અધિકાર." },
+      { jurisdiction_level: "CONSTITUTION", state_name: "ALL_INDIA", act_short_name: "COI", section_or_article: "Article 39A", title_en: "Equal Justice and Free Legal Aid", title_gu: "સમાન ન્યાય અને મફત કાનૂની સહાય", citizen_meaning_gu: "જરૂરિયાતમંદ નાગરિક માટે મફત વકીલ (NALSA/DLSA 15100) નો બંધારણીય હક.", practical_rights_gu: "15100 અથવા જિલ્લા DLSA કચેરીમાંથી મફત વકીલ માંગી શકાય." },
+      { jurisdiction_level: "CONSTITUTION", state_name: "ALL_INDIA", act_short_name: "COI", section_or_article: "Article 226", title_en: "Power of High Courts to issue Writs", title_gu: "હાઈકોર્ટની રિટ સત્તા", citizen_meaning_gu: "મૂળભૂત કે કાયદેસર અધિકાર ભંગ સામે હાઈકોર્ટમાં Habeas Corpus, Mandamus જેવી રિટ.", practical_rights_gu: "Whirlpool અપવાદ મુજબ મૂળભૂત હક ભંગમાં સીધી હાઈકોર્ટ રિટ થઈ શકે." },
+      { jurisdiction_level: "CONSTITUTION", state_name: "ALL_INDIA", act_short_name: "COI", section_or_article: "Article 254", title_en: "Central vs State Law Repugnancy", title_gu: "કેન્દ્ર અને રાજ્ય કાયદા વચ્ચે સંઘીય નિયમ", citizen_meaning_gu: "સંયુક્ત યાદીના વિષય પર કેન્દ્ર-રાજ્યના કાયદા ટકરાય તો સામાન્ય રીતે કેન્દ્રનો કાયદો લાગુ પડે (રાષ્ટ્રપતિ મંજૂરીના અપવાદ સિવાય).", practical_rights_gu: "રાજ્ય-વિશેષ સુધારા સ્થાનિક ગેઝેટ મુજબ ચકાસવા." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "BNSS_2023", section_or_article: "Section 35", title_en: "Notice of Appearance & Arrest Limits (Old 41A)", title_gu: "હાજરી નોટિસ અને ધરપકડ મર્યાદા (જૂની 41A)", citizen_meaning_gu: "7 વર્ષ સુધીની સજાવાળા ગુનામાં સીધી ધરપકડ પહેલા લેખિત હાજરી નોટિસ ફરજિયાત.", practical_rights_gu: "નોટિસનું પાલન કરતા હોવ તો સીધી ધરપકડ સામે રક્ષણ." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "BNSS_2023", section_or_article: "Section 105", title_en: "Mandatory Audio-Video Recording of Search & Seizure", title_gu: "સર્ચ અને જપ્તીનું ફરજિયાત વિડિયો રેકોર્ડિંગ", citizen_meaning_gu: "તલાશી અને વસ્તુ/મોબાઇલ જપ્તીનું ઓડિયો-વિડિયો રેકોર્ડિંગ અને Seizure Memo ફરજિયાત.", practical_rights_gu: "રેકોર્ડિંગ વગરની શંકાસ્પદ જપ્તી કોર્ટમાં પડકારી શકાય." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "BNSS_2023", section_or_article: "Section 173 & 175(3)", title_en: "FIR, Zero FIR, SP Escalation & Magistrate Order", title_gu: "FIR, Zero FIR, SP રજૂઆત અને મેજિસ્ટ્રેટ આદેશ", citizen_meaning_gu: "કોઈપણ પોલીસ સ્ટેશન Zero FIR નોંધવાની ના પાડી શકે નહીં; SHO ના પાડે તો SP (173(4)) અને મેજિસ્ટ્રેટ (175(3)) સમક્ષ અરજી.", practical_rights_gu: "લેખિત અરજીની રસીદ/પોસ્ટલ ટ્રેકિંગ સાચવો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "BNSS_2023", section_or_article: "Section 531", title_en: "Repeal and Savings (July 1, 2024 Temporal Cutoff)", title_gu: "જૂના અને નવા કાયદાનો લાગુ પડવાનો નિયમ (1 જુલાઈ 2024 કટઓફ)", citizen_meaning_gu: "1 જુલાઈ 2024 પહેલાંથી ચાલતી તપાસ/ટ્રાયલ/અપીલ જૂના CrPC મુજબ ચાલે; ત્યારબાદની નવી પ્રક્રિયામાં BNSS લાગુ.", practical_rights_gu: "ઘટના અને FIR તારીખ મુજબ સાચી કલમ લાગી છે કે કેમ તે ખાસ ચકાસો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "BSA_2023", section_or_article: "Section 63", title_en: "Admissibility of Electronic Records (Old IEA 65B)", title_gu: "ડિજિટલ પુરાવાની માન્યતા (WhatsApp/Audio/CCTV)", citizen_meaning_gu: "ઇલેક્ટ્રોનિક પુરાવા નિયત સર્ટિફિકેટ સાથે કોર્ટમાં માન્ય ગણાય છે.", practical_rights_gu: "મૂળ ફાઈલ એડિટ કર્યા વગર મૂળ ડિવાઇસમાં સાચવો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "RTI_ACT_2005", section_or_article: "Section 6 & 7(1)", title_en: "Right to Information (30-Day / 48-Hour Rule)", title_gu: "માહિતી અધિકાર અરજી (30 દિવસ / 48 કલાક)", citizen_meaning_gu: "સરકારી રેકોર્ડ 30 દિવસમાં અને જીવન/સ્વતંત્રતા સંબંધિત માહિતી 48 કલાકમાં આપવી ફરજિયાત.", practical_rights_gu: "જવાબ ન મળે તો 30 દિવસમાં પ્રથમ અપીલ (Sec 19(1))." },
+      { jurisdiction_level: "STATE", state_name: "GUJARAT", act_short_name: "GUJ_POLICE_1951", section_or_article: "Section 147", title_en: "Vexatious Entry, Search or Arrest by Police", title_gu: "પોલીસ અધિકારી દ્વારા ગેરકાયદે પ્રવેશ કે હેરાનગતિ સામે સજા", citizen_meaning_gu: "વાજબી કારણ વગર ગેરકાયદે સર્ચ કે અટકાયત કરનાર પોલીસ અધિકારી સામે કાર્યવાહીની જોગવાઈ.", practical_rights_gu: "SP/IG અને PCA ને CCTV તથા તારીખ-સમય સાથે રજૂઆત." },
+      { jurisdiction_level: "STATE", state_name: "GUJARAT", act_short_name: "GLRC_1879", section_or_article: "Section 135D", title_en: "Land Mutation Notice & 30-Day Objection (Gujarat)", title_gu: "જમીન ફેરફાર નોંધ અને 135D ની 30 દિવસની નોટિસ", citizen_meaning_gu: "7/12 કે હક્ક પત્રકમાં ફેરફાર નોંધ વખતે 135D નોટિસ ફરજિયાત; 30 દિવસમાં વાંધો લઈ શકાય.", practical_rights_gu: "મામલતદાર -> પ્રાંત અધિકારી -> કલેક્ટર -> SSRD (માલિકી હક માટે સિવિલ કોર્ટ)." }
+    ];
+
+    const BUILTIN_PRECEDENTS = [
+      { case_code: "SC_LALITA_KUMARI_2013", case_name: "Lalita Kumari v. Govt. of U.P.", judgment_year: 2013, bench_strength: "5-Judge Constitution Bench", legal_domain: "FIR & Police Duty", ratio_decidendi_en: "Registration of FIR is mandatory if information discloses a cognizable offence.", citizen_impact_gu: "ગંભીર ગુનામાં પોલીસ FIR નોંધવાની ના પાડી શકે નહીં (BNSS Sec 173).", linked_provisions: ["BNSS_2023: Sec 173", "COI: Art 21"] },
+      { case_code: "SC_ARNESH_KUMAR_2014", case_name: "Arnesh Kumar v. State of Bihar", judgment_year: 2014, bench_strength: "2-Judge Bench", legal_domain: "Arrest Safeguards", ratio_decidendi_en: "No automatic arrest in offences up to 7 years; notice of appearance (BNSS Sec 35 / old 41A) mandatory.", citizen_impact_gu: "7 વર્ષથી ઓછી સજાના ગુનામાં સીધી ધરપકડ પહેલા BNSS 35 નોટિસ ફરજિયાત.", linked_provisions: ["BNSS_2023: Sec 35", "COI: Art 21"] },
+      { case_code: "SC_SATENDER_ANTIL_2022", case_name: "Satender Kumar Antil v. CBI", judgment_year: 2022, bench_strength: "2-Judge Bench", legal_domain: "Bail & Arrest Compliance", ratio_decidendi_en: "Bail is the rule, jail the exception; non-compliance with BNSS Sec 35/41A entitles strong bail consideration.", citizen_impact_gu: "જામીન નિયમ છે અને જેલ અપવાદ — નોટિસના નિયમ ભંગ પર જામીનનો મજબૂત આધાર.", linked_provisions: ["BNSS_2023: Sec 35", "BNSS_2023: Sec 482"] },
+      { case_code: "SC_DK_BASU_1997", case_name: "D.K. Basu v. State of West Bengal", judgment_year: 1997, bench_strength: "2-Judge Bench", legal_domain: "Custodial Safeguards", ratio_decidendi_en: "Mandatory arrest memo, visible officer ID, relative intimation, medical exam, and lawyer access.", citizen_impact_gu: "ધરપકડ સમયે અરેસ્ટ મેમો, પરિવારને જાણ અને મેડિકલ તપાસ બંધારણીય ફરજ છે.", linked_provisions: ["COI: Art 22", "BNSS_2023: Sec 47/48"] },
+      { case_code: "SC_PARAMVIR_CCTV_2020", case_name: "Paramvir Singh Saini v. Baljit Singh", judgment_year: 2020, bench_strength: "3-Judge Bench", legal_domain: "Police Station CCTV", ratio_decidendi_en: "Mandatory audio-video CCTV in all police stations & lock-ups; right to seek preservation.", citizen_impact_gu: "પોલીસ સ્ટેશનમાં હેરાનગતિ થાય તો CCTV ફૂટેજ સુરક્ષિત રાખવાની માંગ કરી શકાય.", linked_provisions: ["COI: Art 21", "BSA_2023: Sec 63"] },
+      { case_code: "SC_PRABIR_PURKAYASTHA_2024", case_name: "Prabir Purkayastha v. State (NCT of Delhi)", judgment_year: 2024, bench_strength: "2-Judge Bench", legal_domain: "Grounds of Arrest", ratio_decidendi_en: "Written grounds of arrest must be communicated promptly under Article 22(1); failure vitiates remand.", citizen_impact_gu: "ધરપકડના લેખિત કારણો ન આપવામાં આવે તો અટકાયત ગેરકાયદે ઠરી શકે.", linked_provisions: ["COI: Art 22(1)", "BNSS_2023: Sec 47"] },
+      { case_code: "SC_PUTTASWAMY_2017", case_name: "Justice K.S. Puttaswamy v. Union of India", judgment_year: 2017, bench_strength: "9-Judge Constitution Bench", legal_domain: "Privacy & Digital Rights", ratio_decidendi_en: "Right to privacy is a fundamental right under Article 21; intrusion must satisfy proportionality.", citizen_impact_gu: "વોરંટ કે કાયદેસર પ્રક્રિયા વગર મોબાઇલ તપાસ પ્રાઇવસીના મૂળભૂત હકનો ભંગ છે.", linked_provisions: ["COI: Art 21", "BNSS_2023: Sec 105"] },
+      { case_code: "SC_PARMANAND_KATARA_1989", case_name: "Pt. Parmanand Katara v. Union of India", judgment_year: 1989, bench_strength: "2-Judge Bench", legal_domain: "Emergency Medical Care", ratio_decidendi_en: "Immediate life-saving medical care cannot be delayed for police or legal formalities.", citizen_impact_gu: "અકસ્માતમાં કોઈપણ હોસ્પિટલ પોલીસ કેસના બહાને તાત્કાલિક સારવાર રોકી શકે નહીં.", linked_provisions: ["COI: Art 21", "MV_ACT: Sec 134A"] },
+      { case_code: "SC_ARJUN_KHOTKAR_2020", case_name: "Arjun Panditrao Khotkar v. Kailash Gorantyal", judgment_year: 2020, bench_strength: "3-Judge Bench", legal_domain: "Electronic Evidence", ratio_decidendi_en: "Electronic record certificate (BSA Sec 63 / old 65B) is mandatory for secondary digital copies.", citizen_impact_gu: "WhatsApp/Audio/CCTV કોપી માટે BSA Sec 63 સર્ટિફિકેટ જરૂરી; મૂળ ફોન સાચવો.", linked_provisions: ["BSA_2023: Sec 63"] },
+      { case_code: "SC_WHIRLPOOL_1998", case_name: "Whirlpool Corp. v. Registrar of Trade Marks", judgment_year: 1998, bench_strength: "2-Judge Bench", legal_domain: "Writ Maintainability", ratio_decidendi_en: "Alternate remedy does not bar Article 226 writ where fundamental rights or natural justice are violated.", citizen_impact_gu: "મૂળભૂત હકના ભંગ કે સુનાવણી વગરના ગેરકાયદે આદેશમાં સીધી હાઈકોર્ટ રિટ થઈ શકે.", linked_provisions: ["COI: Art 226"] },
+      { case_code: "SC_BHAJAN_LAL_1992", case_name: "State of Haryana v. Bhajan Lal", judgment_year: 1992, bench_strength: "2-Judge Bench", legal_domain: "Quashing Malicious FIR", ratio_decidendi_en: "Seven categories empowering High Court to quash abusive/mala fide FIRs under BNSS 528 / Art 226.", citizen_impact_gu: "તદ્દન ખોટી કે દ્વેષપૂર્ણ FIR સામે હાઈકોર્ટમાં BNSS Sec 528 (જૂની 482) હેઠળ Quashing થઈ શકે.", linked_provisions: ["BNSS_2023: Sec 528", "COI: Art 226"] }
+    ];
+
+    const BUILTIN_CROSSWALK = [
+      { old_act: "CRPC_1973", old_section: "41A", new_act: "BNSS_2023", new_section: "35", change_summary_gu: "7 વર્ષથી ઓછી સજાના ગુનામાં હાજરી નોટિસ અને ધરપકડના નિયમો." },
+      { old_act: "CRPC_1973", old_section: "50", new_act: "BNSS_2023", new_section: "47", change_summary_gu: "ધરપકડનું કારણ અને જામીનના અધિકારની તાત્કાલિક જાણ." },
+      { old_act: "CRPC_1973", old_section: "50A", new_act: "BNSS_2023", new_section: "48", change_summary_gu: "ધરપકડ અંગે પરિવાર કે મિત્રને જાણ કરવાની પોલીસની ફરજ." },
+      { old_act: "CRPC_1973", old_section: "144", new_act: "BNSS_2023", new_section: "163", change_summary_gu: "જાહેર શાંતિ માટે તાત્કાલિક પ્રતિબંધક આદેશ." },
+      { old_act: "CRPC_1973", old_section: "154", new_act: "BNSS_2023", new_section: "173", change_summary_gu: "FIR, Zero FIR અને e-FIR નોંધવાની પ્રક્રિયા." },
+      { old_act: "CRPC_1973", old_section: "156(3)", new_act: "BNSS_2023", new_section: "175(3)", change_summary_gu: "પોલીસ FIR ન નોંધે તો મેજિસ્ટ્રેટ દ્વારા તપાસનો આદેશ." },
+      { old_act: "CRPC_1973", old_section: "438", new_act: "BNSS_2023", new_section: "482", change_summary_gu: "આગોતરા જામીન (Anticipatory Bail)." },
+      { old_act: "CRPC_1973", old_section: "482", new_act: "BNSS_2023", new_section: "528", change_summary_gu: "ખોટી FIR રદ (Quashing) કરવાની હાઈકોર્ટની સત્તા." },
+      { old_act: "IPC_1860", old_section: "302", new_act: "BNS_2023", new_section: "103", change_summary_gu: "હત્યા (Murder) માટે સજા." },
+      { old_act: "IPC_1860", old_section: "307", new_act: "BNS_2023", new_section: "109", change_summary_gu: "હત્યાનો પ્રયાસ (Attempt to Murder)." },
+      { old_act: "IPC_1860", old_section: "323", new_act: "BNS_2023", new_section: "115(2)", change_summary_gu: "સ્વેચ્છાએ ઈજા પહોંચાડવી." },
+      { old_act: "IPC_1860", old_section: "354", new_act: "BNS_2023", new_section: "74", change_summary_gu: "મહિલાની લાજ લેવાના ઇરાદે હુમલો." },
+      { old_act: "IPC_1860", old_section: "354D", new_act: "BNS_2023", new_section: "78", change_summary_gu: "પીછો કરવો / ઓનલાઇન સ્ટોકિંગ." },
+      { old_act: "IPC_1860", old_section: "376", new_act: "BNS_2023", new_section: "64", change_summary_gu: "બળાત્કારના ગુના માટે સજા." },
+      { old_act: "IPC_1860", old_section: "379", new_act: "BNS_2023", new_section: "303(2)", change_summary_gu: "ચોરી (Theft)." },
+      { old_act: "IPC_1860", old_section: "406", new_act: "BNS_2023", new_section: "316(2)", change_summary_gu: "ગુનાહિત વિશ્વાસઘાત." },
+      { old_act: "IPC_1860", old_section: "420", new_act: "BNS_2023", new_section: "318(4)", change_summary_gu: "છેતરપિંડી (Cheating)." },
+      { old_act: "IPC_1860", old_section: "498A", new_act: "BNS_2023", new_section: "85 & 86", change_summary_gu: "પતિ કે સાસરિયા દ્વારા ક્રૂરતા." },
+      { old_act: "IPC_1860", old_section: "500", new_act: "BNS_2023", new_section: "356(2)", change_summary_gu: "બદનક્ષી (Defamation)." },
+      { old_act: "IPC_1860", old_section: "506", new_act: "BNS_2023", new_section: "351(2)/(3)", change_summary_gu: "ગુનાહિત ધમકી (Criminal Intimidation)." },
+      { old_act: "IEA_1872", old_section: "65B", new_act: "BSA_2023", new_section: "63", change_summary_gu: "ઇલેક્ટ્રોનિક પુરાવા (WhatsApp/Audio/CCTV) ની માન્યતા." }
+    ];
+
+    let attachments = [];
+    let mediaRecorder = null;
+    let audioChunks = [];
+    let recordTimer = null;
+    let recordSeconds = 0;
+    let recognition = null;
+    let isDictating = false;
+    let vaultMode = "laws";
+    let lastResult = null;
+    let passInterval = null;
+    let elapsedInterval = null;
+    let activeAbortController = null;
+    let deferredInstallPrompt = null;
+    let waitingSW = null;
+
+    const LS_URL = "ss_supabase_url";
+    const LS_KEY = "ss_supabase_key";
+    const LS_VAULT = "ss_offline_vault_v2";
+    const LS_HISTORY = "ss_case_history_v2";
+    const LS_SESSION = "ss_anon_session";
+
+    const IDB_NAME = "samvidhan_shilp_db";
+    const IDB_STORE = "kv";
+    let idbPromise = null;
+
+    function openIDB() {
+      if (idbPromise) return idbPromise;
+      if (!("indexedDB" in window)) return Promise.resolve(null);
+      idbPromise = new Promise((resolve) => {
+        try {
+          const req = indexedDB.open(IDB_NAME, 1);
+          req.onupgradeneeded = (e) => {
+            const db = e.target.result;
+            if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE, { keyPath: "k" });
+          };
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => resolve(null);
+        } catch { resolve(null); }
+      });
+      return idbPromise;
+    }
+
+    async function idbSet(k, v) {
+      const db = await openIDB();
+      if (!db) return;
+      try { db.transaction(IDB_STORE, "readwrite").objectStore(IDB_STORE).put({ k, v, ts: Date.now() }); } catch {}
+    }
+
+    async function idbClearAll() {
+      const db = await openIDB();
+      if (!db) return;
+      try { db.transaction(IDB_STORE, "readwrite").objectStore(IDB_STORE).clear(); } catch {}
+    }
+
+    function getSessionHash() {
+      let s = localStorage.getItem(LS_SESSION);
+      if (!s) {
+        s = "ss_" + Math.random().toString(36).slice(2) + Date.now().toString(36);
+        localStorage.setItem(LS_SESSION, s);
+      }
+      return s;
+    }
+
+    function getConfig() {
+      const url = (localStorage.getItem(LS_URL) || DEFAULT_SUPABASE_URL || "").trim().replace(/\/+$/, "");
+      const key = (localStorage.getItem(LS_KEY) || DEFAULT_SUPABASE_ANON_KEY || "").trim();
+      return { url, key };
+    }
+
+    function getEndpoint() {
+      const { url } = getConfig();
+      return url ? url + "/functions/v1/" + EDGE_FUNCTION_SLUG : "";
+    }
+
+    function getHeaders() {
+      const { key } = getConfig();
+      const h = { "Content-Type": "application/json" };
+      if (key) {
+        h["apikey"] = key;
+        h["Authorization"] = "Bearer " + key;
+      }
+      return h;
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.style.display = "block";
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => { t.style.display = "none"; }, 3000);
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function updateNetworkUI() {
+      const pill = document.getElementById("netStatus");
+      if (navigator.onLine) {
+        pill.classList.remove("offline");
+        pill.innerHTML = '<span class="dot"></span><span>Online</span>';
+      } else {
+        pill.classList.add("offline");
+        pill.innerHTML = '<span class="dot"></span><span>Offline</span>';
+      }
+    }
+
+    function checkConfigBanner() {
+      document.getElementById("configWarning").style.display = getConfig().url ? "none" : "block";
+    }
+
+    function openConfigModal() {
+      const { url, key } = getConfig();
+      document.getElementById("cfgUrl").value = url;
+      document.getElementById("cfgKey").value = key;
+      document.getElementById("connTestStatus").textContent = "";
+      document.getElementById("configModal").classList.add("open");
+    }
+
+    function closeConfigModal() {
+      document.getElementById("configModal").classList.remove("open");
+    }
+
+    async function testBackendConnection() {
+      const rawUrl = document.getElementById("cfgUrl").value.trim().replace(/\/+$/, "");
+      const rawKey = document.getElementById("cfgKey").value.trim();
+      const statusEl = document.getElementById("connTestStatus");
+      if (!rawUrl.startsWith("https://")) {
+        statusEl.style.color = "#fca5a5";
+        statusEl.textContent = "❌ URL https://...supabase.co thi chalu thavu joie.";
+        return;
+      }
+      statusEl.style.color = "#fde68a";
+      statusEl.textContent = "⏳ Connecting to samvidhan-brain v2.0...";
+      try {
+        const headers = { "Content-Type": "application/json" };
+        if (rawKey) { headers["apikey"] = rawKey; headers["Authorization"] = "Bearer " + rawKey; }
+        const res = await fetch(rawUrl + "/functions/v1/" + EDGE_FUNCTION_SLUG, {
+          method: "POST",
+          headers,
+          body: JSON.stringify({ action: "sync_vault", state: "GUJARAT" })
+        });
+        const data = await res.json();
+        if (res.ok && data.status === "ok") {
+          statusEl.style.color = "#6ee7b7";
+          statusEl.textContent = "✅ Live Connected! (" + (data.laws?.length || 0) + " Laws, " + (data.precedents?.length || 0) + " SC Rulings, " + (data.playbooks?.length || 0) + " Playbooks)";
+        } else {
+          statusEl.style.color = "#fca5a5";
+          statusEl.textContent = "❌ HTTP " + res.status + ": " + (data.error || data.message || "Verify JWT OFF check karo");
+        }
+      } catch (e) {
+        statusEl.style.color = "#fca5a5";
+        statusEl.textContent = "❌ Network/CORS Error: " + e.message;
+      }
+    }
+
+    async function saveConfig() {
+      const url = document.getElementById("cfgUrl").value.trim().replace(/\/+$/, "");
+      const key = document.getElementById("cfgKey").value.trim();
+      if (!url || !url.startsWith("https://")) {
+        showToast("Sachu https://...supabase.co URL nakho");
+        return;
+      }
+      localStorage.setItem(LS_URL, url);
+      localStorage.setItem(LS_KEY, key);
+      closeConfigModal();
+      checkConfigBanner();
+      showToast("Backend saved! Syncing Judicial Vault...");
+      await syncVaultFromBackend(true);
+    }
+
+    function panicWipeAll() {
+      if (!confirm("Tamaru badhu local history, attachments ane saved drafts device mathi turant delete karvu che?")) return;
+      attachments = [];
+      lastResult = null;
+      document.getElementById("queryInput").value = "";
+      document.getElementById("resultContainer").style.display = "none";
+      document.getElementById("resultContainer").innerHTML = "";
+      localStorage.removeItem(LS_HISTORY);
+      localStorage.removeItem(LS_SESSION);
+      idbClearAll();
+      renderAttachments();
+      renderHistory();
+      showToast("🧹 Device history & cache saaf thai gaya!");
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll(".tab-view").forEach((el) => el.classList.remove("active"));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add("active");
+      document.querySelectorAll(".nav-btn").forEach((b) => b.classList.remove("active"));
+      const navBtn = btn || document.querySelector(`.nav-btn[data-tab="${tabId}"]`);
+      if (navBtn) navBtn.classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function fillPreset(text) {
+      document.getElementById("queryInput").value = text;
+      document.getElementById("queryInput").focus();
+    }
+
+    function toggleSpeechToText() {
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) {
+        showToast("Aa browser ma voice dictation support nathi — Audio Proof button vapro");
+        return;
+      }
+      const btn = document.getElementById("dictateBtn");
+      if (isDictating && recognition) { recognition.stop(); return; }
+      recognition = new SR();
+      recognition.lang = "gu-IN";
+      recognition.interimResults = false;
+      recognition.continuous = false;
+      recognition.onstart = () => { isDictating = true; btn.classList.add("listening"); btn.textContent = "🛑 Stop..."; };
+      recognition.onresult = (e) => {
+        const transcript = e.results?.[0]?.[0]?.transcript || "";
+        if (transcript) {
+          const ta = document.getElementById("queryInput");
+          ta.value = (ta.value.trim() ? ta.value.trim() + " " : "") + transcript;
+        }
+      };
+      recognition.onerror = () => showToast("Voice dictation error — fari try karo");
+      recognition.onend = () => { isDictating = false; btn.classList.remove("listening"); btn.textContent = "🗣️ Boline Lakho"; };
+      recognition.start();
+    }
+
+    function getAttachmentsByteSize() {
+      return attachments.reduce((sum, a) => sum + (a.base64 ? a.base64.length : 0), 0);
+    }
+
+    function renderAttachments() {
+      const box = document.getElementById("attList");
+      const meter = document.getElementById("payloadMeter");
+      box.innerHTML = "";
+      if (!attachments.length) { meter.style.display = "none"; return; }
+      const totalMB = (getAttachmentsByteSize() / (1024 * 1024)).toFixed(2);
+      meter.style.display = "block";
+      meter.textContent = `📎 ${attachments.length}/3 Attachments • Payload: ${totalMB} MB / 3.20 MB max`;
+
+      attachments.forEach((att, idx) => {
+        const card = document.createElement("div");
+        card.className = "att-card";
+        const left = document.createElement("div");
+        left.style.display = "flex";
+        left.style.alignItems = "center";
+        left.style.gap = "8px";
+
+        if (att.previewUrl && att.mimeType.startsWith("image/")) {
+          const img = document.createElement("img");
+          img.src = att.previewUrl;
+          img.className = "thumb";
+          left.appendChild(img);
+        } else if (att.previewUrl && att.mimeType.startsWith("audio/")) {
+          const aud = document.createElement("audio");
+          aud.controls = true;
+          aud.src = att.previewUrl;
+          left.appendChild(aud);
+        } else {
+          const sp = document.createElement("span");
+          sp.textContent = "📄";
+          left.appendChild(sp);
+        }
+
+        const lbl = document.createElement("span");
+        const kb = Math.round((att.base64.length * 0.75) / 1024);
+        lbl.textContent = `${att.fileName || "File"} (${kb} KB)`;
+        left.appendChild(lbl);
+
+        const rm = document.createElement("button");
+        rm.className = "att-rm";
+        rm.textContent = "×";
+        rm.onclick = () => {
+          if (att.previewUrl && att.previewUrl.startsWith("blob:")) {
+            try { URL.revokeObjectURL(att.previewUrl); } catch {}
+          }
+          attachments.splice(idx, 1);
+          renderAttachments();
+        };
+
+        card.appendChild(left);
+        card.appendChild(rm);
+        box.appendChild(card);
+      });
+    }
+
+    function compressImage(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onload = () => {
+            const maxDim = 1350;
+            let w = img.width, h = img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w > h) { h = Math.round(h * maxDim / w); w = maxDim; }
+              else { w = Math.round(w * maxDim / h); h = maxDim; }
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = w;
+            canvas.height = h;
+            canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+            let quality = 0.76;
+            let dataUrl = canvas.toDataURL("image/jpeg", quality);
+            while (dataUrl.length > 900000 && quality > 0.45) {
+              quality -= 0.12;
+              dataUrl = canvas.toDataURL("image/jpeg", quality);
+            }
+            resolve({ mimeType: "image/jpeg", base64: dataUrl.split(",")[1], fileName: file.name || "notice_photo.jpg", previewUrl: dataUrl });
+          };
+          img.onerror = reject;
+          img.src = e.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function readFileAsBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (e) => resolve({ mimeType: file.type || "application/pdf", base64: String(e.target.result).split(",")[1], fileName: file.name });
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handleFileSelection(files) {
+      for (const f of Array.from(files)) {
+        if (attachments.length >= 3) { showToast("Max 3 files attach kari shako cho"); break; }
+        try {
+          let item;
+          if (f.type.startsWith("image/")) {
+            item = await compressImage(f);
+          } else {
+            if (f.size > 2.2 * 1024 * 1024) { showToast("PDF 2.2 MB karta nani rakhjo"); continue; }
+            item = await readFileAsBase64(f);
+          }
+          if (getAttachmentsByteSize() + item.base64.length > MAX_TOTAL_PAYLOAD_BYTES) {
+            showToast("Total payload 3.2 MB thi vadhi gayu — nani file mukjo");
+            continue;
+          }
+          attachments.push(item);
+        } catch { showToast("File read karva ma error aavyo"); }
+      }
+      renderAttachments();
+    }
+
+    async function toggleVoiceRecording() {
+      const btn = document.getElementById("voiceBtn");
+      const lbl = document.getElementById("voiceLabel");
+      if (mediaRecorder && mediaRecorder.state === "recording") {
+        mediaRecorder.stop();
+        clearInterval(recordTimer);
+        btn.classList.remove("recording");
+        lbl.textContent = "Audio Proof";
+        return;
+      }
+      if (attachments.length >= 3) { showToast("Pehla ek file remove karo (max 3)"); return; }
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { showToast("Aa browser ma audio recording support nathi"); return; }
+
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        let options = {};
+        if (typeof MediaRecorder !== "undefined" && MediaRecorder.isTypeSupported) {
+          if (MediaRecorder.isTypeSupported("audio/webm;codecs=opus")) options = { mimeType: "audio/webm;codecs=opus" };
+          else if (MediaRecorder.isTypeSupported("audio/webm")) options = { mimeType: "audio/webm" };
+          else if (MediaRecorder.isTypeSupported("audio/mp4")) options = { mimeType: "audio/mp4" };
+        }
+        audioChunks = [];
+        mediaRecorder = new MediaRecorder(stream, options);
+        mediaRecorder.ondataavailable = (e) => { if (e.data && e.data.size > 0) audioChunks.push(e.data); };
+        mediaRecorder.onstop = () => {
+          stream.getTracks().forEach((t) => t.stop());
+          const actualMime = (mediaRecorder.mimeType || "audio/webm").split(";")[0];
+          const blob = new Blob(audioChunks, { type: actualMime });
+          const previewUrl = URL.createObjectURL(blob);
+          const reader = new FileReader();
+          reader.onloadend = () => {
+            const b64 = String(reader.result).split(",")[1];
+            if (getAttachmentsByteSize() + b64.length > MAX_TOTAL_PAYLOAD_BYTES) {
+              showToast("Audio file moti che — tunki clip record karo");
+              URL.revokeObjectURL(previewUrl);
+              return;
+            }
+            attachments.push({ mimeType: actualMime, base64: b64, fileName: `Audio_${recordSeconds}s`, previewUrl });
+            renderAttachments();
+            showToast("Audio proof attach thai gayu!");
+          };
+          reader.readAsDataURL(blob);
+        };
+        recordSeconds = 0;
+        mediaRecorder.start();
+        btn.classList.add("recording");
+        lbl.textContent = "Stop (0s)";
+        recordTimer = setInterval(() => {
+          recordSeconds++;
+          lbl.textContent = `Stop (${recordSeconds}s)`;
+          if (recordSeconds >= 75) toggleVoiceRecording();
+        }, 1000);
+      } catch { showToast("Mic permission allow karo"); }
+    }
+
+    function startPassAnimation() {
+      const steps = ["p1", "p2", "p3", "p4", "p5"];
+      steps.forEach((id) => {
+        const el = document.getElementById(id);
+        el.className = "pass-step";
+        el.textContent = el.textContent.replace(/^[✅🔄⏳]\s*/, "⏳ ");
+      });
+      document.getElementById("loaderBox").classList.add("show");
+      let secs = 0;
+      document.getElementById("elapsedTimer").textContent = "0s";
+      elapsedInterval = setInterval(() => { secs++; document.getElementById("elapsedTimer").textContent = secs + "s"; }, 1000);
+
+      let idx = 0;
+      const tick = () => {
+        if (idx > 0 && idx <= steps.length) {
+          const prev = document.getElementById(steps[idx - 1]);
+          prev.className = "pass-step done";
+          prev.textContent = prev.textContent.replace(/^[✅🔄⏳]\s*/, "✅ ");
+        }
+        if (idx < steps.length) {
+          const cur = document.getElementById(steps[idx]);
+          cur.className = "pass-step active";
+          cur.textContent = cur.textContent.replace(/^[✅🔄⏳]\s*/, "🔄 ");
+          idx++;
+        }
+      };
+      tick();
+      passInterval = setInterval(tick, 4000);
+    }
+
+    function stopPassAnimation() {
+      clearInterval(passInterval);
+      clearInterval(elapsedInterval);
+      document.getElementById("loaderBox").classList.remove("show");
+    }
+
+    function cancelActiveAnalysis() {
+      if (activeAbortController) {
+        activeAbortController.abort();
+        activeAbortController = null;
+        showToast("Analysis cancel kari didhu");
+      }
+    }
+
+    async function runAnalysis() {
+      const endpoint = getEndpoint();
+      if (!endpoint) { openConfigModal(); showToast("Pehla Supabase URL connect karo"); return; }
+      if (!navigator.onLine) { showToast("Internet bandh che — Offline SOS & Drafts vapro!"); switchTab("tab-sos"); return; }
+
+      const text = document.getElementById("queryInput").value.trim();
+      const state = document.getElementById("stateSelect").value;
+      if (!text && attachments.length === 0) { showToast("Samasya lakho athva Photo/PDF/Audio upload karo"); return; }
+
+      const btn = document.getElementById("analyzeBtn");
+      btn.disabled = true;
+      startPassAnimation();
+      document.getElementById("resultContainer").style.display = "none";
+
+      activeAbortController = new AbortController();
+      const timeoutId = setTimeout(() => { if (activeAbortController) activeAbortController.abort(); }, 75000);
+
+      try {
+        const cleanAtts = attachments.map(({ mimeType, base64, fileName }) => ({ mimeType, base64, fileName }));
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: getHeaders(),
+          body: JSON.stringify({ action: "analyze", state, text, attachments: cleanAtts, sessionHash: getSessionHash() }),
+          signal: activeAbortController.signal
+        });
+        clearTimeout(timeoutId);
+        const data = await res.json();
+        if (!res.ok || data.error) throw new Error(data.details || data.error || ("HTTP " + res.status));
+
+        lastResult = { ...data, queryText: text || "[Uploaded Evidence]", createdAt: new Date().toISOString() };
+        renderResult(lastResult);
+        saveToHistory(lastResult);
+        attachments.forEach((a) => { if (a.previewUrl && a.previewUrl.startsWith("blob:")) URL.revokeObjectURL(a.previewUrl); });
+        attachments = [];
+        renderAttachments();
+      } catch (err) {
+        const msg = err.name === "AbortError" ? "Request cancel athva timeout thai. Fari try karo." : err.message;
+        showToast("Error: " + msg);
+        document.getElementById("resultContainer").style.display = "block";
+        document.getElementById("resultContainer").innerHTML = `
+          <div class="card" style="border-color: var(--crimson);">
+            <div class="card-title" style="color:#fca5a5;">⚠️ Analysis Error</div>
+            <p style="font-size:13px; margin:0 0 10px;">${escapeHtml(msg)}</p>
+            <p style="font-size:12px; color:var(--muted); margin:0 0 10px;">⚙️ Setup ma <strong>Test Live Connection</strong> check karo ane Verify JWT OFF hoy te pakku karo.</p>
+            <button class="btn-secondary" onclick="runAnalysis()">🔄 Retry Analysis</button>
+          </div>`;
+      } finally {
+        clearTimeout(timeoutId);
+        activeAbortController = null;
+        stopPassAnimation();
+        btn.disabled = false;
+      }
+    }
+
+    function renderMarkdown(md) {
+      const text = String(md || "");
+      const codeBlocks = [];
+      const tokenized = text.replace(/```[\w]*\n?([\s\S]*?)```/g, (_, code) => {
+        const idx = codeBlocks.length;
+        codeBlocks.push(`<pre>${escapeHtml(code.trim())}</pre>`);
+        return `@@CODEBLOCK_${idx}@@`;
+      });
+
+      const lines = tokenized.split("\n");
+      let html = "";
+      let listTag = null;
+      let inTable = false;
+
+      const closeList = () => { if (listTag) { html += `</${listTag}>`; listTag = null; } };
+      const closeTable = () => { if (inTable) { html += "</tbody></table>"; inTable = false; } };
+
+      const inlineFmt = (s) => escapeHtml(s)
+        .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+        .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+        .replace(/`([^`]+)`/g, "<code style='background:#1e293b;padding:1px 5px;border-radius:4px;'>$1</code>");
+
+      for (let i = 0; i < lines.length; i++) {
+        const line = lines[i].trim();
+        if (!line) { closeList(); closeTable(); continue; }
+
+        const cbMatch = line.match(/^@@CODEBLOCK_(\d+)@@$/);
+        if (cbMatch) { closeList(); closeTable(); html += codeBlocks[Number(cbMatch[1])]; continue; }
+
+        if (line.startsWith("|") && line.endsWith("|")) {
+          closeList();
+          const cells = line.slice(1, -1).split("|").map((c) => c.trim());
+          if (cells.every((c) => /^[-:]+$/.test(c))) continue;
+          if (!inTable) {
+            html += "<table><thead><tr>" + cells.map((c) => `<th>${inlineFmt(c)}</th>`).join("") + "</tr></thead><tbody>";
+            inTable = true;
+          } else {
+            html += "<tr>" + cells.map((c) => `<td>${inlineFmt(c)}</td>`).join("") + "</tr>";
+          }
+          continue;
+        } else { closeTable(); }
+
+        if (/^---+$/.test(line)) { closeList(); html += "<hr />"; }
+        else if (/^###\s+/.test(line)) { closeList(); html += "<h4>" + inlineFmt(line.replace(/^###\s+/, "")) + "</h4>"; }
+        else if (/^##\s+/.test(line)) { closeList(); html += "<h3>" + inlineFmt(line.replace(/^##\s+/, "")) + "</h3>"; }
+        else if (/^#\s+/.test(line)) { closeList(); html += "<h2>" + inlineFmt(line.replace(/^#\s+/, "")) + "</h2>"; }
+        else if (/^>\s*/.test(line)) { closeList(); html += "<blockquote>" + inlineFmt(line.replace(/^>\s*/, "")) + "</blockquote>"; }
+        else if (/^\d+\.\s+/.test(line)) {
+          if (listTag !== "ol") { closeList(); html += "<ol>"; listTag = "ol"; }
+          html += "<li>" + inlineFmt(line.replace(/^\d+\.\s+/, "")) + "</li>";
+        } else if (/^[-*•]\s+/.test(line)) {
+          if (listTag !== "ul") { closeList(); html += "<ul>"; listTag = "ul"; }
+          html += "<li>" + inlineFmt(line.replace(/^[-*•]\s+/, "")) + "</li>";
+        } else {
+          closeList();
+          html += "<p style='margin:6px 0;'>" + inlineFmt(line) + "</p>";
+        }
+      }
+      closeList();
+      closeTable();
+      return html;
+    }
+
+    function extractFormalDraft(md) {
+      const str = String(md || "");
+      const idx = str.search(/(?:Ready-to-Use|Formal Legal Application|Formal Application|Representation Draft|📝)/i);
+      if (idx === -1) return "";
+      const slice = str.slice(idx);
+      const codeMatch = slice.match(/```[\w]*\n?([\s\S]*?)```/);
+      if (codeMatch && codeMatch[1].trim().length > 40) return codeMatch[1].trim();
+      return slice.replace(/^[^\n]*\n/, "").trim();
+    }
+
+    function renderResult(data) {
+      const box = document.getElementById("resultContainer");
+      box.style.display = "block";
+
+      let sosHtml = "";
+      if (data.urgencyLevel === "CRITICAL_SOS" || data.urgencyLevel === "HIGH") {
+        const helplines = Array.isArray(data.helplines) && data.helplines.length ? data.helplines : ["112", "15100"];
+        sosHtml = `
+          <div class="sos-banner">
+            <h3>🚨 ${data.urgencyLevel === "CRITICAL_SOS" ? "CRITICAL SOS — Immediate Helplines" : "High-Priority Legal Action"}</h3>
+            <div class="helpline-row">
+              ${helplines.map((h) => `<a class="call-btn" href="tel:${escapeHtml(h)}">📞 Call ${escapeHtml(h)}</a>`).join("")}
+            </div>
+          </div>`;
+      }
+
+      const citations = data.citationAudit?.verifiedCitations || [];
+      const precedents = data.citationAudit?.verifiedPrecedents || [];
+      const verifyFlags = data.citationAudit?.verificationFlags || [];
+      const gStatus = data.citationAudit?.groundingStatus || "";
+      const grounded = gStatus === "JUDICIAL_DB_AND_SC_GROUNDED" || gStatus === "DATABASE_GROUNDED";
+      const groundedLabel = gStatus === "JUDICIAL_DB_AND_SC_GROUNDED"
+        ? "✅ Judicial Grounded (" + citations.length + " Laws + " + precedents.length + " SC Rulings)"
+        : grounded
+          ? "✅ DB Grounded (" + citations.length + " Laws" + (precedents.length ? " + " + precedents.length + " SC" : "") + ")"
+          : "⚖️ Constitutional Guidance";
+
+      let defectsHtml = "";
+      if (Array.isArray(data.documentDefectsFound) && data.documentDefectsFound.length > 0) {
+        defectsHtml = `
+          <div class="defect-box">
+            <strong>🔍 Forensic Document / Procedural Defects Detected:</strong>
+            <ul style="margin:6px 0 0; padding-left:18px;">
+              ${data.documentDefectsFound.map((d) => `<li>${escapeHtml(d)}</li>`).join("")}
+            </ul>
+          </div>`;
+      }
+
+      const rt = data.redTeamSummary || {};
+      const hasRT = (rt.maintainabilityObjections?.length || 0) + (rt.temporalLawTraps?.length || 0) + (rt.likelyCounterArguments?.length || 0) + (rt.proceduralTraps?.length || 0) + (rt.missingEvidenceGaps?.length || 0) > 0;
+      const redTeamHtml = hasRT ? `
+        <details>
+          <summary>🛡️ Pass-3 Judicial Red-Team Audit (Maintainability, Temporal Traps &amp; Counter-Arguments)</summary>
+          <div style="font-size:12.5px; margin-top:8px; color:#cbd5e1;">
+            ${rt.maintainabilityObjections?.length ? `<p><strong>Forum / Maintainability Objections:</strong></p><ul>${rt.maintainabilityObjections.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}
+            ${rt.temporalLawTraps?.length ? `<p><strong>Temporal Cutoff Traps (BNSS Sec 531):</strong></p><ul>${rt.temporalLawTraps.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}
+            ${rt.likelyCounterArguments?.length ? `<p><strong>Opposing Counsel Counter-Arguments:</strong></p><ul>${rt.likelyCounterArguments.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}
+            ${rt.proceduralTraps?.length ? `<p><strong>Procedural Traps:</strong></p><ul>${rt.proceduralTraps.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}
+            ${rt.missingEvidenceGaps?.length ? `<p><strong>BSA Sec 63 Evidence Gaps:</strong></p><ul>${rt.missingEvidenceGaps.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}
+            ${rt.limitationWarnings?.length ? `<p><strong>Limitation Warnings:</strong></p><ul>${rt.limitationWarnings.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}
+          </div>
+        </details>` : "";
+
+      const extractedDraft = extractFormalDraft(data.advisorResponse);
+      const draftStudioHtml = extractedDraft ? `
+        <div class="draft-studio">
+          <div class="card-title" style="color:#6ee7b7; margin-bottom:6px;">
+            <span>📝 Quick-Fill Formal Application Draft</span>
+            <button class="btn-emerald" style="padding:5px 10px; font-size:11px;" onclick="copyQuickDraft()">📋 Copy Draft Only</button>
+          </div>
+          <div class="draft-grid">
+            <input type="text" id="qfName" placeholder="Replace [Name]" oninput="applyQuickFill()" />
+            <input type="text" id="qfPlace" placeholder="Replace [Place]" oninput="applyQuickFill()" />
+          </div>
+          <textarea id="quickDraftArea" style="min-height:170px; font-size:13px;">${escapeHtml(extractedDraft)}</textarea>
+        </div>` : "";
+
+      box.innerHTML = `
+        ${sosHtml}
+        <div class="card">
+          <div class="meta-badges">
+            <span class="badge ${grounded ? "verified" : "warn"}">${groundedLabel}</span>
+            <span class="badge">📍 ${escapeHtml(data.stateJurisdiction || "GUJARAT")}</span>
+            <span class="badge">📅 ${escapeHtml(data.incidentDateEra || "POST_JULY_2024")}</span>
+            ${data.disputeDomain ? `<span class="badge">🏛️ ${escapeHtml(data.disputeDomain)}</span>` : ""}
+            ${data.synthesisModel ? `<span class="badge">🧠 ${escapeHtml(data.synthesisModel)}</span>` : ""}
+          </div>
+          ${citations.length ? `<div class="meta-badges">${citations.map((c) => `<span class="badge verified">📜 ${escapeHtml(c)}</span>`).join("")}</div>` : ""}
+          ${precedents.length ? `<div class="meta-badges">${precedents.map((p) => `<span class="badge warn">🏛️ SC: ${escapeHtml(p)}</span>`).join("")}</div>` : ""}
+          ${verifyFlags.length ? `<div class="defect-box" style="margin-top:4px;"><strong>⚠️ Citation Verification Note:</strong> ${escapeHtml(verifyFlags.join(" "))}</div>` : ""}
+          ${defectsHtml}
+          <div class="md-output">${renderMarkdown(data.advisorResponse || "")}</div>
+          ${draftStudioHtml}
+          ${redTeamHtml}
+          <div class="action-bar">
+            <button class="btn-secondary" onclick="copyAdvisorText()">📋 Copy Full Report</button>
+            <button class="btn-secondary" onclick="shareWhatsApp()">💬 WhatsApp Share</button>
+            <button class="btn-secondary" onclick="window.print()">🖨️ Save Official PDF</button>
+          </div>
+        </div>`;
+
+      window._rawExtractedDraft = extractedDraft;
+      box.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function applyQuickFill() {
+      const raw = window._rawExtractedDraft || "";
+      const name = document.getElementById("qfName")?.value.trim();
+      const place = document.getElementById("qfPlace")?.value.trim();
+      const today = new Date().toLocaleDateString("en-IN");
+      let out = raw.replace(/\[Date\]|\[તારીખ\]/gi, today);
+      if (name) out = out.replace(/\[Name\]|\[Your Name\]|\[નામ\]/gi, name);
+      if (place) out = out.replace(/\[Place\]|\[City\]|\[સ્થળ\]/gi, place);
+      const area = document.getElementById("quickDraftArea");
+      if (area) area.value = out;
+    }
+
+    function copyQuickDraft() {
+      const area = document.getElementById("quickDraftArea");
+      if (!area || !area.value.trim()) return;
+      navigator.clipboard.writeText(area.value).then(() => showToast("Formal Draft copy thai gayu!"));
+    }
+
+    function copyAdvisorText() {
+      if (!lastResult?.advisorResponse) return;
+      navigator.clipboard.writeText(lastResult.advisorResponse).then(() => showToast("Full report copy thai gayu!"));
+    }
+
+    function shareWhatsApp() {
+      if (!lastResult?.advisorResponse) return;
+      const snippet = "⚖️ *Samvidhan Shilp v2.0 Report*\n\n" + lastResult.advisorResponse.slice(0, 1800);
+      window.open("https://wa.me/?text=" + encodeURIComponent(snippet), "_blank");
+    }
+
+    function saveToHistory(item) {
+      let arr = [];
+      try { arr = JSON.parse(localStorage.getItem(LS_HISTORY) || "[]"); } catch {}
+      arr.unshift({ queryText: item.queryText, createdAt: item.createdAt, stateJurisdiction: item.stateJurisdiction, urgencyLevel: item.urgencyLevel, payload: item });
+      arr = arr.slice(0, 8);
+      localStorage.setItem(LS_HISTORY, JSON.stringify(arr));
+      idbSet("history", arr);
+      renderHistory();
+    }
+
+    function renderHistory() {
+      let arr = [];
+      try { arr = JSON.parse(localStorage.getItem(LS_HISTORY) || "[]"); } catch {}
+      const card = document.getElementById("historyCard");
+      const list = document.getElementById("historyList");
+      if (!arr.length) { card.style.display = "none"; return; }
+      card.style.display = "block";
+      list.innerHTML = arr.map((h, i) => `
+        <div style="padding:9px 0; border-bottom:1px solid var(--border); cursor:pointer;" onclick="loadHistory(${i})">
+          <div style="font-size:13px; font-weight:700; color:var(--text);">${escapeHtml(h.queryText.slice(0, 88))}${h.queryText.length > 88 ? "..." : ""}</div>
+          <div style="font-size:11px; color:var(--muted); margin-top:2px;">📍 ${escapeHtml(h.stateJurisdiction || "GUJARAT")} • ${new Date(h.createdAt).toLocaleString()}</div>
+        </div>`).join("");
+    }
+
+    function loadHistory(idx) {
+      try {
+        const arr = JSON.parse(localStorage.getItem(LS_HISTORY) || "[]");
+        if (arr[idx]?.payload) { lastResult = arr[idx].payload; renderResult(lastResult); }
+      } catch {}
+    }
+
+    function clearHistory() {
+      localStorage.removeItem(LS_HISTORY);
+      renderHistory();
+      showToast("Local history wipe thai gayu!");
+    }
+
+    function shareEmergencyLocation() {
+      if (!navigator.geolocation) { showToast("Aa device ma GPS support nathi"); return; }
+      showToast("GPS location shodhe che...");
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const mapsUrl = `https://maps.google.com/?q=${pos.coords.latitude.toFixed(6)},${pos.coords.longitude.toFixed(6)}`;
+          const msg = `🚨 EMERGENCY SOS (Samvidhan Shilp)\nMare madad ni jarur che. Maru live location:\n${mapsUrl}`;
+          window.open("https://wa.me/?text=" + encodeURIComponent(msg), "_blank");
+        },
+        () => showToast("Location permission allow karo"),
+        { enableHighAccuracy: true, timeout: 10000 }
+      );
+    }
+
+    function getVaultData() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(LS_VAULT) || "null");
+        if (saved && (saved.laws?.length || saved.playbooks?.length)) return saved;
+      } catch {}
+      return { syncedAt: null, laws: BUILTIN_LAWS, playbooks: BUILTIN_PLAYBOOKS, crosswalk: BUILTIN_CROSSWALK, precedents: BUILTIN_PRECEDENTS };
+    }
+
+    function mergeByKey(primary, fallback, keyFn) {
+      const map = new Map();
+      (fallback || []).forEach((item) => map.set(keyFn(item), item));
+      (primary || []).forEach((item) => map.set(keyFn(item), item));
+      return Array.from(map.values());
+    }
+
+    async function syncVaultFromBackend(notify = false) {
+      const endpoint = getEndpoint();
+      if (!endpoint || !navigator.onLine) {
+        if (notify) showToast("Offline chho — Built-in Judicial Vault active che");
+        return;
+      }
+      try {
+        const state = document.getElementById("stateSelect").value || "GUJARAT";
+        const res = await fetch(endpoint, { method: "POST", headers: getHeaders(), body: JSON.stringify({ action: "sync_vault", state }) });
+        const data = await res.json();
+        if (res.ok && data.status === "ok") {
+          const merged = {
+            syncedAt: data.syncedAt,
+            laws: mergeByKey(data.laws, BUILTIN_LAWS, (x) => (x.act_short_name + ":" + x.section_or_article).toLowerCase()),
+            playbooks: mergeByKey(data.playbooks, BUILTIN_PLAYBOOKS, (x) => x.crisis_code),
+            crosswalk: mergeByKey(data.crosswalk, BUILTIN_CROSSWALK, (x) => (x.old_act + ":" + x.old_section).toLowerCase()),
+            precedents: mergeByKey(data.precedents, BUILTIN_PRECEDENTS, (x) => x.case_code || x.case_name)
+          };
+          localStorage.setItem(LS_VAULT, JSON.stringify(merged));
+          idbSet("vault", merged);
+          renderPlaybooks();
+          renderVault();
+          if (notify) showToast(`✅ Synced: ${merged.laws.length} Laws, ${merged.precedents.length} SC Rulings, ${merged.playbooks.length} Playbooks`);
+        } else if (notify) { showToast("Sync error: HTTP " + res.status); }
+      } catch { if (notify) showToast("Sync fail — ⚙️ Setup ma URL/JWT check karo"); }
+    }
+
+    function renderPlaybooks() {
+      const vault = getVaultData();
+      const meta = document.getElementById("vaultSyncMeta");
+      meta.textContent = vault.syncedAt
+        ? "Offline Vault Last Synced: " + new Date(vault.syncedAt).toLocaleString()
+        : "Built-in Offline Vault Active (" + BUILTIN_PLAYBOOKS.length + " Crisis Playbooks) • Live DB mate Sync dabavo";
+
+      const box = document.getElementById("playbooksContainer");
+      box.innerHTML = (vault.playbooks || BUILTIN_PLAYBOOKS).map((pb) => {
+        const actions = Array.isArray(pb.immediate_actions_gu) ? pb.immediate_actions_gu : [];
+        const donts = Array.isArray(pb.do_not_do_gu) ? pb.do_not_do_gu : [];
+        const secs = Array.isArray(pb.linked_sections) ? pb.linked_sections : [];
+        return `
+          <div class="playbook-card">
+            <h3>${escapeHtml(pb.crisis_title_gu || pb.crisis_code)}</h3>
+            <strong style="font-size:12px; color:#6ee7b7;">✅ Turant Shu Karvu:</strong>
+            <ul class="do-list">${actions.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>
+            <strong style="font-size:12px; color:#fca5a5;">⛔ Shu Na Karvu:</strong>
+            <ul class="dont-list">${donts.map((d) => `<li>${escapeHtml(d)}</li>`).join("")}</ul>
+            <div class="meta-badges" style="margin-top:8px; margin-bottom:0;">
+              ${secs.map((s) => `<span class="badge verified">⚖️ ${escapeHtml(s)}</span>`).join("")}
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    function switchVaultMode(mode) {
+      vaultMode = mode;
+      document.getElementById("segLaws").classList.toggle("active", mode === "laws");
+      document.getElementById("segPrecedents").classList.toggle("active", mode === "precedents");
+      document.getElementById("segCrosswalk").classList.toggle("active", mode === "crosswalk");
+      renderVault();
+    }
+
+    function renderVault() {
+      const vault = getVaultData();
+      const q = (document.getElementById("vaultSearch").value || "").trim().toLowerCase();
+      const list = document.getElementById("vaultList");
+      const meta = document.getElementById("vaultCountMeta");
+
+      if (vaultMode === "laws") {
+        const all = vault.laws || BUILTIN_LAWS;
+        const items = all.filter((l) => !q || [l.act_short_name, l.section_or_article, l.title_en, l.title_gu, l.citizen_meaning_gu, (l.emergency_tags || []).join(" ")].join(" ").toLowerCase().includes(q));
+        meta.textContent = `Showing ${items.length} of ${all.length} verified statutory provisions (Offline Ready)`;
+        if (!items.length) { list.innerHTML = '<div class="card" style="text-align:center; color:var(--muted);">Koi matching kaydo na malyo.</div>'; return; }
+        list.innerHTML = items.map((l) => `
+          <div class="law-item">
+            <div class="law-head">
+              <span class="law-code">${escapeHtml(l.act_short_name)} • ${escapeHtml(l.section_or_article)}</span>
+              <span class="badge">${escapeHtml(l.jurisdiction_level || "")} (${escapeHtml(l.state_name || "ALL_INDIA")})</span>
+            </div>
+            <h4>${escapeHtml(l.title_gu || l.title_en)}</h4>
+            <p>${escapeHtml(l.citizen_meaning_gu || "")}</p>
+            ${l.practical_rights_gu ? `<p style="color:#a7f3d0;"><strong>🛡️ Hak:</strong> ${escapeHtml(l.practical_rights_gu)}</p>` : ""}
+          </div>`).join("");
+      } else if (vaultMode === "precedents") {
+        const all = vault.precedents || BUILTIN_PRECEDENTS;
+        const items = all.filter((p) => !q || [p.case_name, p.legal_domain, p.ratio_decidendi_en, p.citizen_impact_gu, (p.linked_provisions || []).join(" "), (p.emergency_tags || []).join(" ")].join(" ").toLowerCase().includes(q));
+        meta.textContent = `Showing ${items.length} of ${all.length} Landmark Supreme Court Precedents (Offline Ready)`;
+        if (!items.length) { list.innerHTML = '<div class="card" style="text-align:center; color:var(--muted);">Koi matching Supreme Court chukado na malyo.</div>'; return; }
+        list.innerHTML = items.map((p) => `
+          <div class="law-item">
+            <div class="law-head">
+              <span class="law-code">🏛️ SC (${escapeHtml(p.judgment_year)}) • ${escapeHtml(p.bench_strength || "Supreme Court")}</span>
+              <span class="badge">${escapeHtml(p.legal_domain || "")}</span>
+            </div>
+            <h4>${escapeHtml(p.case_name)}</h4>
+            <p><strong>Ratio Decidendi:</strong> ${escapeHtml(p.ratio_decidendi_en || "")}</p>
+            <p style="color:#a7f3d0;"><strong>🛡️ Nagrik Fydo:</strong> ${escapeHtml(p.citizen_impact_gu || "")}</p>
+            ${(p.linked_provisions && p.linked_provisions.length) ? `<div class="meta-badges" style="margin-top:6px;margin-bottom:0;">${p.linked_provisions.map((lp) => `<span class="badge verified">${escapeHtml(lp)}</span>`).join("")}</div>` : ""}
+          </div>`).join("");
+      } else {
+        const all = vault.crosswalk || BUILTIN_CROSSWALK;
+        const items = all.filter((c) => !q || [c.old_act, c.old_section, c.new_act, c.new_section, c.change_summary_gu].join(" ").toLowerCase().includes(q));
+        meta.textContent = `Showing ${items.length} of ${all.length} IPC/CrPC/IEA -> BNS/BNSS/BSA mappings`;
+        if (!items.length) { list.innerHTML = '<div class="card" style="text-align:center; color:var(--muted);">Koi matching crosswalk section na malyu.</div>'; return; }
+        list.innerHTML = items.map((c) => `
+          <div class="law-item">
+            <div class="law-head">
+              <span class="badge" style="color:#fca5a5;">Juno: ${escapeHtml(c.old_act)} Sec ${escapeHtml(c.old_section)}</span>
+              <span style="color:var(--gold-bright); font-weight:800;">➜</span>
+              <span class="law-code">Navo: ${escapeHtml(c.new_act)} Sec ${escapeHtml(c.new_section)}</span>
+            </div>
+            <p>${escapeHtml(c.change_summary_gu || "")}</p>
+          </div>`).join("");
+      }
+    }
+
+    function buildOfflineDraft() {
+      const tpl = document.getElementById("draftTemplateSelect").value;
+      const name = document.getElementById("dfName").value.trim() || "[તમારું પૂરું નામ]";
+      const phone = document.getElementById("dfPhone").value.trim() || "[મોબાઇલ નંબર]";
+      const place = document.getElementById("dfPlace").value.trim() || "[શહેર / જિલ્લો, ગુજરાત]";
+      const auth = document.getElementById("dfAuthority").value.trim() || "[સંબંધિત પોલીસ સ્ટેશન / કચેરી / બેંક]";
+      const details = document.getElementById("dfDetails").value.trim() || "[ઘટનાની તારીખ, સમય અને મુખ્ય વિગત અહીં લખો]";
+      const today = new Date().toLocaleDateString("en-IN");
+
+      let text = "";
+      if (tpl === "sp_fir") {
+        text = `તારીખ: ${today}\nસ્થળ: ${place}\n\nપ્રતિ,\nમાનનીય પોલીસ અધિક્ષક શ્રી (SP / DSP),\n${place}\n\nવિષય: BNSS 2023 કલમ 173(4) હેઠળ કોગ્નિઝેબલ ગુનામાં FIR નોંધવા અંગે લેખિત રજૂઆત.\n\nમાનનીય સાહેબ શ્રી,\n\nહું, ${name} (મોબાઇલ: ${phone}), રહે. ${place}, આથી નમ્ર અરજ કરું છું કે:\n1. ઘટનાની વિગત: ${details}\n2. આ બાબતે મેં ${auth} ખાતે ફરિયાદ નોંધાવવા રજૂઆત કરી હતી, પરંતુ આજદિન સુધી FIR નોંધવામાં આવી નથી.\n3. સુપ્રીમ કોર્ટના Lalita Kumari બંધારણીય બેન્ચના ચુકાદા અને BNSS 2023 કલમ 173 મુજબ કોગ્નિઝેબલ ગુનામાં FIR/Zero FIR નોંધવી ફરજિયાત છે.\n\nમાટે નમ્ર વિનંતી છે કે કલમ 173(4) હેઠળ તાત્કાલિક FIR નોંધી કાયદેસરની તપાસ કરવા આદેશ આપશો જી.\n\nબિડાણ: પુરાવાની નકલો (BSA Sec 63 મુજબ)\n\nઆપનો વિશ્વાસુ,\n${name}\nમોબાઇલ: ${phone}`;
+      } else if (tpl === "rti_app") {
+        text = `તારીખ: ${today}\nસ્થળ: ${place}\n\nપ્રતિ,\nજાહેર માહિતી અધિકારી (PIO),\n${auth}, ${place}\n\nવિષય: માહિતી અધિકાર અધિનિયમ (RTI Act) 2005 ની કલમ 6(1) હેઠળ માહિતી મેળવવા અરજી.\n\nમહોદય,\n\nહું ભારતીય નાગરિક ${name} (મોબાઇલ: ${phone}), રહે. ${place}, RTI Act 2005 હેઠળ નીચે મુજબની પ્રમાણિત માહિતી માંગું છું:\n\n1. અરજી વિગત / માંગેલી માહિતી:\n${details}\n\n2. આ માહિતી સંબંધિત ફાઈલ નોટિંગ અને દૈનિક કાર્યવાહી રિપોર્ટ (Action Taken Report) ની પ્રમાણિત નકલ આપવા વિનંતી.\n3. નિયત અરજી ફી (રાજ્ય નિયમ મુજબ) સાથે સામેલ છે (BPL કાર્ડધારકને ફી માફી લાગુ).\n4. કલમ 7(1) મુજબ 30 દિવસની સમયમર્યાદામાં લેખિત જવાબ મોકલવા વિનંતી.\n\nઆપનો વિશ્વાસુ,\n${name}\nમોબાઇલ: ${phone}`;
+      } else if (tpl === "cyber_bank") {
+        text = `Date: ${today}\nPlace: ${place}\n\nTo,\nThe Branch Manager,\n${auth}, ${place}\n\nSubject: Urgent Request for Account/Transaction Freeze & Chargeback — Unauthorized Cyber Fraud (1930 Reported)\n\nRespected Sir/Madam,\n\nI, ${name} (Mobile: ${phone}), hold an account with your branch. I wish to report an immediate unauthorized cyber fraud transaction:\n\n1. Incident & Transaction Details (UTR / Amount / Date & Time):\n${details}\n\n2. I have already reported / am reporting this on National Cyber Crime Helpline 1930 and cybercrime.gov.in.\n3. As per RBI unauthorized electronic banking transaction guidelines, please immediately mark a lien/freeze on disputed funds, block compromised credentials, and provide a written complaint acknowledgement number.\n\nYours faithfully,\n${name}\nMobile: ${phone}`;
+      } else {
+        text = `તારીખ: ${today}\nસ્થળ: ${place}\n\nપ્રતિ,\nમાનનીય પોલીસ અધિક્ષક શ્રી (SP) / પોલીસ કમિશનર શ્રી,\n${place}\n\nવિષય: ${auth} ખાતે ગેરકાયદે અટકાયત/હેરાનગતિ અંગે ફરિયાદ અને CCTV ફૂટેજ સુરક્ષિત રાખવા અરજી.\n\nમાનનીય સાહેબ શ્રી,\n\nહું ${name} (મોબાઇલ: ${phone}), રહે. ${place}, નમ્ર રજૂઆત કરું છું કે:\n1. વિગત: ${details}\n2. ભારતીય બંધારણના Article 21, 22 તથા BNSS Sec 35 અને Gujarat Police Act Sec 147 મુજબ કાયદાની પ્રક્રિયા વિના કોઈપણ નાગરિકને હેરાન કરી શકાય નહીં.\n3. સુપ્રીમ કોર્ટના Paramvir Singh Saini (2020) ચુકાદા મુજબ ${auth} ના સંબંધિત તારીખ-સમયના CCTV ફૂટેજ તાત્કાલિક સુરક્ષિત (Preserve) રાખવા અને નિષ્પક્ષ તપાસ કરવા નમ્ર વિનંતી છે.\n\nઆપનો વિશ્વાસુ,\n${name}\nમોબાઇલ: ${phone}`;
+      }
+      document.getElementById("draftOutputBox").value = text;
+    }
+
+    function copyOfflineDraft() { navigator.clipboard.writeText(document.getElementById("draftOutputBox").value).then(() => showToast("Offline Draft copy thai gayu!")); }
+    function shareOfflineDraftWA() { window.open("https://wa.me/?text=" + encodeURIComponent(document.getElementById("draftOutputBox").value), "_blank"); }
+    function printOfflineDraft() { window.print(); }
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      document.getElementById("installBanner").classList.add("show");
+    });
+
+    document.getElementById("installAppBtn").onclick = async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      const choice = await deferredInstallPrompt.userChoice;
+      deferredInstallPrompt = null;
+      document.getElementById("installBanner").classList.remove("show");
+      if (choice.outcome === "accepted") showToast("🎉 Samvidhan Shilp install thai gayu!");
+    };
+
+    document.getElementById("swReloadBtn").onclick = () => { if (waitingSW) waitingSW.postMessage({ type: "SKIP_WAITING" }); };
+
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").then((reg) => {
+          if (reg.waiting) { waitingSW = reg.waiting; document.getElementById("swUpdateBanner").classList.add("show"); }
+          reg.addEventListener("updatefound", () => {
+            const nw = reg.installing;
+            if (!nw) return;
+            nw.addEventListener("statechange", () => {
+              if (nw.state === "installed" && navigator.serviceWorker.controller) {
+                waitingSW = nw;
+                document.getElementById("swUpdateBanner").classList.add("show");
+              }
+            });
+          });
+        }).catch(() => {});
+
+        let refreshing = false;
+        navigator.serviceWorker.addEventListener("controllerchange", () => {
+          if (!refreshing) { refreshing = true; window.location.reload(); }
+        });
+      });
+    }
+
+    document.getElementById("openConfigBtn").onclick = openConfigModal;
+    document.getElementById("panicWipeBtn").onclick = panicWipeAll;
+    document.getElementById("cameraInput").onchange = (e) => { handleFileSelection(e.target.files); e.target.value = ""; };
+    document.getElementById("galleryInput").onchange = (e) => { handleFileSelection(e.target.files); e.target.value = ""; };
+    document.getElementById("pdfInput").onchange = (e) => { handleFileSelection(e.target.files); e.target.value = ""; };
+    document.getElementById("stateSelect").onchange = () => { if (getEndpoint() && navigator.onLine) syncVaultFromBackend(false); };
+
+    window.addEventListener("online", updateNetworkUI);
+    window.addEventListener("offline", updateNetworkUI);
+
+    (function handleParams() {
+      try {
+        const p = new URLSearchParams(window.location.search);
+        const sb = p.get("sb");
+        if (sb && sb.startsWith("https://") && sb.includes(".supabase.co")) {
+          localStorage.setItem(LS_URL, sb.replace(/\/+$/, ""));
+        }
+        const tab = p.get("tab");
+        if (tab === "sos") switchTab("tab-sos");
+        else if (tab === "vault") switchTab("tab-vault");
+        else if (tab === "drafts") switchTab("tab-drafts");
+      } catch {}
+    })();
+
+    updateNetworkUI();
+    checkConfigBanner();
+    renderPlaybooks();
+    renderVault();
+    renderHistory();
+    buildOfflineDraft();
+
+    if (getEndpoint() && navigator.onLine) syncVaultFromBackend(false);
+  </script>
+</body>
+</html>

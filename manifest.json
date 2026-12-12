@@ -1,0 +1,95 @@
+{
+  "id": "./",
+  "name": "સંવિધાન શિલ્પ — Samvidhan Shilp AI v2.0 JUDICIAL PRO",
+  "short_name": "Samvidhan Shilp",
+  "description": "5-Pass Judicial Adversarial Indian Constitutional & Citizen Rights AI Engine (BNS/BNSS/BSA + Landmark SC Precedents + Offline SOS Vault)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070c18",
+  "theme_color": "#0b132b",
+  "lang": "gu",
+  "categories": [
+    "utilities",
+    "education",
+    "government",
+    "productivity"
+  ],
+  "shortcuts": [
+    {
+      "name": "5-Pass Judicial AI Advisor",
+      "short_name": "AI Advisor",
+      "url": "./?tab=advisor",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Emergency Offline SOS",
+      "short_name": "Offline SOS",
+      "url": "./?tab=sos",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Laws & SC Rulings Vault",
+      "short_name": "Law Vault",
+      "url": "./?tab=vault",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Offline Formal Drafts",
+      "short_name": "Drafts",
+      "url": "./?tab=drafts",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
