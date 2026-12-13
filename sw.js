@@ -1,5 +1,5 @@
-/* Samvidhan Shilp v2.0 JUDICIAL PRO — Zero-Split-Brain Offline-First Service Worker */
-const STATIC_CACHE = 'samvidhan-shilp-static-v2.0.0';
+/* Samvidhan Shilp v3.0.1 JUDICIAL PRO — Zero-Split-Brain Offline-First Service Worker */
+const STATIC_CACHE = 'samvidhan-shilp-static-v3.0.1';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -98,4 +98,3 @@ self.addEventListener('fetch', (event) => {
     );
   }
 });
-
