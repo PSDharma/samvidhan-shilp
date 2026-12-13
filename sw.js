@@ -1,5 +1,5 @@
-/* Samvidhan Shilp v3.0.1 JUDICIAL PRO — Zero-Split-Brain Offline-First Service Worker */
-const STATIC_CACHE = 'samvidhan-shilp-static-v3.0.1';
+/* Samvidhan Shilp v3.3.0 APEX PRO — Offline-First Service Worker */
+const STATIC_CACHE = 'samvidhan-shilp-static-v3.3.0';
 const CORE_ASSETS = [
   './',
   './index.html',
