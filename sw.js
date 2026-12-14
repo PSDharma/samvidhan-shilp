@@ -1,5 +1,5 @@
-/* Samvidhan Shilp v3.4.0 ULTRA APEX PRO — Offline-First Service Worker */
-const STATIC_CACHE = 'samvidhan-shilp-static-v3.4.0';
+/* Samvidhan Shilp v4.0.0 OMEGA APEX PRO — Offline-First Service Worker */
+const STATIC_CACHE = 'samvidhan-shilp-static-v4.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',
