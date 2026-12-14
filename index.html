@@ -7,13 +7,13 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self' https://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
   <meta name="theme-color" content="#0b132b" />
-  <meta name="description" content="Samvidhan Shilp AI v3.3.0 APEX PRO — 4-Layer Citizen Empowerment PWA: Saral Saar, Live Dialogue Shield, PhD Judicial IRAC, Offline BSA Sec 63(4)(c) SHA-256 Hasher, 33 SC Precedents & 13 Deadlines" />
+  <meta name="description" content="Samvidhan Shilp AI v3.4.0 ULTRA APEX PRO — 4-Layer Citizen Empowerment PWA: Saral Saar, Live Dialogue Shield, PhD Judicial IRAC, Offline BSA Sec 63(4)(c) SHA-256 Hasher, 44 SC Precedents & 18 Deadlines" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Samvidhan Shilp" />
 
-  <title>સંવિધાન શિલ્પ — Samvidhan Shilp AI v3.3.0 APEX PRO</title>
+  <title>સંવિધાન શિલ્પ — Samvidhan Shilp AI v3.4.0 ULTRA APEX PRO</title>
 
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
@@ -452,7 +452,17 @@
     }
     .layer-pane { display: none; }
     .layer-pane.active { display: block; animation: fadeIn 0.18s ease-out; }
-    .tts-bar { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 8px; }
+    .tts-bar { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+    .stream-cursor {
+      display: inline-block;
+      width: 8px;
+      height: 15px;
+      background: var(--gold-bright);
+      margin-left: 3px;
+      vertical-align: middle;
+      animation: blinkCursor 0.85s infinite;
+    }
+    @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     .hash-display {
       background: #060a14;
       border: 1px solid rgba(16, 185, 129, 0.45);
@@ -683,7 +693,7 @@
 <body>
 
   <div id="swUpdateBanner" class="sys-banner">
-    <span>✨ Navu Samvidhan Shilp v3.3.0 APEX PRO Update ready che!</span>
+    <span>✨ Navu Samvidhan Shilp v3.4.0 ULTRA APEX PRO Update ready che!</span>
     <button id="swReloadBtn">Update Now</button>
   </div>
   <div id="installBanner" class="sys-banner" style="background:linear-gradient(90deg,#0f172a,#1e293b); border-bottom:1px solid var(--gold);">
@@ -695,8 +705,8 @@
     <div class="brand">
       <div class="brand-icon">⚖️</div>
       <div>
-        <h1>સંવિધાન શિલ્પ <span class="ver-pill">v3.3 APEX</span></h1>
-        <small>4-Layer Shield + BSA 63 SHA-256 • BNS/BNSS/BSA</small>
+        <h1>સંવિધાન શિલ્પ <span class="ver-pill">v3.4 ULTRA</span></h1>
+        <small>Real-Time Streaming + 4-Layer Shield • BNS/BNSS/BSA</small>
       </div>
     </div>
     <div class="top-actions">
@@ -748,6 +758,10 @@
           <button class="chip" onclick="fillPreset('Mara sambandhi ni dharpakad 63 divas pehla 7 varsh sudhi ni saja vala guna ma thai hati ane haju chargesheet nathi aavi. Default bail mate turant shu karvu?')">⛓️ Default Bail (60/90d)</button>
           <button class="chip" onclick="fillPreset('Gujarat ma mari kheti ni jamin ma 135D notice vagar nakli dastavej (forged sale deed) na aadhar e bija nu naam chadi gayu che ane 45 divas thai gaya che. RTS, Civil Court ane Gujarat Land Grabbing Act no rasto shu che?')">🌾 7/12 &amp; Land Grabbing</button>
           <button class="chip" onclick="fillPreset('Mare sathe online cyber fraud thayu che ane bank mathi paisa kapai gaya che. 1930, bank freeze ane BSA 63(4)(c) SHA-256 evidence mate turant shu karvu?')">💳 Cyber Fraud (1930)</button>
+          <button class="chip" onclick="fillPreset('Mara lagna 3 varsh pehla thaya hata ane have parspar sammati thi chhutachheda (Mutual Divorce HMA 13B), bharanposhan, balak ni custody ane maru Stridhan parat melavva kayo kaydesar rasto che?')">👨‍👩‍👧 Divorce / Custody / Stridhan</button>
+          <button class="chip" onclick="fillPreset('Gujarat ma vadiloparjit (ancestral) kheti ni jamin ane makan ma dikri no kaydesar hisso (Hindu Succession Act Sec 6 — Vineeta Sharma) ketlo hoy ane 7/12 ma naam chadavva shu karvu?')">🏠 Varasai / Dikri Milkat Haq</button>
+          <button class="chip" onclick="fillPreset('Builder e flat no kabjo 1.5 varsh modo karyo che athva mediclaim/insurance company e khoti rite claim reject karyo che. RERA Sec 18 refund + interest ane Consumer Court e-Daakhil no kaydesar rasto shu che?')">🏢 Builder RERA / Insurance</button>
+          <button class="chip" onclick="fillPreset('Company 5 varsh ni nokri pachi Gratuity ane chhella mahina no pagar rokine bethi che, athva makanmalik court order vagar makan khali karavva light-pani kapvani dhamki aape che — turant shu karvu?')">💼 Gratuity / Tenant Rights</button>
           <button class="chip" onclick="fillPreset('Mane police ke court tarf thi notice/challan aavyu che. Hu photo/PDF upload karu chu — tema koi procedural defect che ke nahi te check karo.')">📄 Notice Forensic Scan</button>
         </div>
 
@@ -779,17 +793,17 @@
         <div id="attList" class="att-list"></div>
 
         <button id="analyzeBtn" class="btn-primary" onclick="runAnalysis(false)">
-          <span>⚖️ 5-Pass Apex Judicial Analysis (v3.3 PRO)</span>
+          <span>⚖️ 5-Pass Apex Judicial Analysis (v3.4 ULTRA)</span>
         </button>
       </div>
 
       <div id="loaderBox" class="loader-box">
         <div class="card-title" style="color:var(--gold-bright); margin-bottom:6px;">
-          <span>🧠 5-Pass Apex Judicial Engine v3.3.0 Chale Che...</span>
+          <span>🧠 5-Pass Apex Judicial Engine v3.4.0 Chale Che...</span>
           <span id="elapsedTimer" class="badge warn">0s</span>
         </div>
         <div class="pass-step" id="p1">⏳ Pass 1: Forensic Fact, BNSS Sec 531 Temporal &amp; Defect Scan</div>
-        <div class="pass-step" id="p2">⏳ Pass 2: 5D Graph (50 Laws + 33 SC Rulings + 12 Forums + 13 Deadlines)</div>
+        <div class="pass-step" id="p2">⏳ Pass 2: 5D Graph (66 Laws + 44 SC Rulings + 16 Forums + 18 Deadlines)</div>
         <div class="pass-step" id="p3">⏳ Pass 3: Bench Red-Team &amp; Special-Statute Override Check</div>
         <div class="pass-step" id="p4">⏳ Pass 4: 4-Layer Synthesis (Saral + Dialogue Shield + PhD IRAC + Draft)</div>
         <div class="pass-step" id="p5">⏳ Pass 5: Negation-Aware Citation &amp; BNSS Trap Firewall</div>
@@ -883,6 +897,10 @@
           <option value="police_harass">4. Police Gairkayde Herangati / CCTV Preservation Arji (Paramvir Singh Saini)</option>
           <option value="cheque_138">5. Cheque Bounce Statutory Demand Notice (NI Act Sec 138(b))</option>
           <option value="rts_108">6. Gujarat Prant Adhikari RTS Appeal Arji (Rule 108(5) &amp; 135D)</option>
+          <option value="family_maint_dv">7. Kutumbik Bharanposhan, Gharelu Hinsa &amp; Stridhan Return Arji (BNSS 144 &amp; PWDVA)</option>
+          <option value="family_divorce_13b">8. Mutual Consent Divorce / Family Court Arji Draft (HMA Sec 13B &amp; 24)</option>
+          <option value="consumer_rera_notice">9. Consumer Deficiency / Builder RERA Sec 18 Refund &amp; Interest Notice</option>
+          <option value="tenant_injunction_notice">10. Tenant Illegal Eviction / Water-Electricity Cut Police &amp; Civil Notice</option>
         </select>
 
         <div class="draft-grid" style="margin-top:10px;">
@@ -957,7 +975,7 @@
 
   <div id="configModal" class="modal-backdrop">
     <div class="modal">
-      <h2>⚙️ SAMVIDHAN-SHILP Backend Setup (v3.3.0 APEX)</h2>
+      <h2>⚙️ SAMVIDHAN-SHILP Backend Setup (v3.4.0 ULTRA APEX)</h2>
       <p style="margin:0 0 8px; font-size:12.5px; color:var(--muted);">
         Production URL already pre-configured che. Custom Supabase URL paste karo to <code>/rest/v1</code> ke extra path app aapmele clean kari de che.
       </p>
@@ -1088,10 +1106,31 @@
       { jurisdiction_level: "STATE", state_name: "GUJARAT", act_short_name: "GLRC_1879", section_or_article: "Section 135D", title_en: "Land Mutation 135D Notice (Gujarat)", title_gu: "જમીન 7/12 ફેરફાર નોંધ અને 135D ની 30 દિવસની નોટિસ", citizen_meaning_gu: "7/12 માં ફેરફાર નોંધ વખતે 135D નોટિસ ફરજિયાત; 30 દિવસમાં વાંધો લઈ શકાય.", practical_rights_gu: "મામલતદાર -> પ્રાંત અધિકારી (Rule 108(5)) -> કલેક્ટર -> SSRD (માલિકી હક માટે સિવિલ કોર્ટ)." },
       { jurisdiction_level: "STATE", state_name: "GUJARAT", act_short_name: "GLRR_1972", section_or_article: "Rule 108(5) & 108(6)", title_en: "Gujarat RTS Appeal (Prant 60d) & Collector/SSRD Revision", title_gu: "ગુજરાત RTS અપીલ (પ્રાંત અધિકારી 60 દિવસ) અને કલેક્ટર/SSRD રિવિઝન", citizen_meaning_gu: "પ્રમાણિત થયેલી ખોટી 7/12 નોંધ સામે 60 દિવસમાં પ્રાંત અધિકારી સમક્ષ RTS અપીલ થઈ શકે.", practical_rights_gu: "નોંધ રદ કરવા RTS અપીલ અને નકલી દસ્તાવેજ રદ કરવા સિવિલ કોર્ટ (SRA Sec 31)." },
       { jurisdiction_level: "STATE", state_name: "GUJARAT", act_short_name: "GUJ_LAND_GRAB_2020", section_or_article: "Section 4(3), 9(6), 11 & 12A", title_en: "Gujarat Land Grabbing Act (10-14 yrs Jail, Special Court 6m)", title_gu: "ગુજરાત લેન્ડ ગ્રેબિંગ એક્ટ 2020 (10-14 વર્ષ સજા અને સ્પેશિયલ કોર્ટ)", citizen_meaning_gu: "જમીન પચાવી પાડવા પર 10 થી 14 વર્ષ જેલ + જંત્રી મુજબ દંડ; 6 મહિનામાં નિકાલ અને 30 દિવસમાં હાઈકોર્ટ અપીલ.", practical_rights_gu: "જિલ્લા કલેક્ટર લેન્ડ ગ્રેબિંગ કમિટી અરજી + સમાંતર સિવિલ દાવો." },
-      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "SRA_1963", section_or_article: "Section 31 & 34", title_en: "Cancellation of Forged Sale Deed & Declaration of Title", title_gu: "નકલી વેચાણ દસ્તાવેજ રદ કરવાની સિવિલ કોર્ટની એકમાત્ર સત્તા", citizen_meaning_gu: "રજિસ્ટર્ડ વેચાણ દસ્તાવેજ રદ કરવાની અને માલિકી હક નક્કી કરવાની સત્તા ફક્ત સિવિલ કોર્ટ પાસે જ છે.", practical_rights_gu: "દસ્તાવેજ જાણમાં આવ્યાના 3 વર્ષમાં સિવિલ દાવો અને Order 39 Stay (મનાઈ હુકમ) અરજી કરો." }
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "SRA_1963", section_or_article: "Section 31 & 34", title_en: "Cancellation of Forged Sale Deed & Declaration of Title", title_gu: "નકલી વેચાણ દસ્તાવેજ રદ કરવાની સિવિલ કોર્ટની એકમાત્ર સત્તા", citizen_meaning_gu: "રજિસ્ટર્ડ વેચાણ દસ્તાવેજ રદ કરવાની અને માલિકી હક નક્કી કરવાની સત્તા ફક્ત સિવિલ કોર્ટ પાસે જ છે.", practical_rights_gu: "દસ્તાવેજ જાણમાં આવ્યાના 3 વર્ષમાં સિવિલ દાવો અને Order 39 Stay (મનાઈ હુકમ) અરજી કરો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "HMA_1955", section_or_article: "Section 13 & 13B", title_en: "Divorce & Mutual Consent Divorce (6m Waiver)", title_gu: "છૂટાછેડા (Sec 13) અને પરસ્પર સંમતિથી છૂટાછેડા (Sec 13B)", citizen_meaning_gu: "ક્રૂરતા કે 2 વર્ષ ત્યાગ પર Sec 13 હેઠળ અને 1 વર્ષ અલગ રહ્યા બાદ Sec 13B હેઠળ પરસ્પર સંમતિથી છૂટાછેડા (6 મહિના માફ થઈ શકે).", practical_rights_gu: "Amardeep Singh (2017) મુજબ સમાધાન પૂર્ણ હોય તો 6 મહિનાનો રાહ જોવાનો સમય માફ થઈ શકે." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "HMA_1955", section_or_article: "Section 24 & 25", title_en: "Interim Maintenance & Permanent Alimony", title_gu: "કેસ દરમિયાન વચગાળાનું ભરણપોષણ (Sec 24) અને કાયમી એલિમની (Sec 25)", citizen_meaning_gu: "આવક ન ધરાવતા પક્ષને કેસ ખર્ચ + વચગાળાનું ભરણપોષણ અને અંતે કાયમી એલિમનીનો હક.", practical_rights_gu: "Rajnesh v. Neha મુજબ આવક સોગંદનામું રજૂ કરો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "GWA_1890", section_or_article: "Section 7, 12 & 25", title_en: "Child Custody & Visitation (Paramount Welfare)", title_gu: "બાળકની કસ્ટડી અને મુલાકાત હક (Child Welfare Paramount)", citizen_meaning_gu: "5 વર્ષથી નાના બાળકની કસ્ટડી સામાન્ય રીતે માતા પાસે અને દરેક કેસમાં બાળકનું હિત સર્વોપરી (Gaurav Nagpal 2009).", practical_rights_gu: "ફેમિલી કોર્ટમાં વચગાળાની કસ્ટડી કે મુલાકાત હકની અરજી કરો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "HSA_1956", section_or_article: "Section 6 & 14", title_en: "Daughter Coparcenary Birthright & Stridhan Ownership", title_gu: "વડીલોપાર્જિત મિલકતમાં દીકરીનો સમાન હિસ્સો (Sec 6) અને સ્ત્રીધન માલિકી (Sec 14)", citizen_meaning_gu: "બાપદાદાની મિલકતમાં દીકરીનો જન્મસિદ્ધ સમાન હિસ્સો (Vineeta Sharma 2020) અને દાગીના/સ્ત્રીધન પર પૂર્ણ માલિકી.", practical_rights_gu: "સ્ત્રીધન પરત ન આપે તો BNS 316 / PWDVA Sec 19(8) હેઠળ કાર્યવાહી." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "BNS_2023", section_or_article: "Section 85 & 86", title_en: "Cruelty by Husband/Relatives (Old 498A) & Dowry Shield", title_gu: "ઘરેલુ ક્રૂરતા અને દહેજ ત્રાસ (BNS 85 & 86 — જૂની 498A)", citizen_meaning_gu: "દહેજ કે ક્રૂરતા સામે FIR (BNS 85/86), સાથે નિર્દોષ દૂરના સગાઓને ખોટી રીતે ફસાવવા સામે Arnesh Kumar & Kahkashan Kausar રક્ષણ.", practical_rights_gu: "7 વર્ષથી ઓછી સજા હોવાથી BNSS Sec 35 નોટિસ ફરજિયાત." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "FCA_1984", section_or_article: "Section 7, 9 & 19", title_en: "Family Court Jurisdiction & 30-Day High Court Appeal", title_gu: "ફેમિલી કોર્ટ અધિકારક્ષેત્ર, સમાધાન (Sec 9) અને 30 દિવસમાં હાઈકોર્ટ અપીલ (Sec 19)", citizen_meaning_gu: "ફેમિલી કોર્ટના આખરી હુકમ સામે 30 દિવસમાં હાઈકોર્ટ ડિવિઝન બેન્ચમાં અપીલ થઈ શકે.", practical_rights_gu: "હુકમની પ્રમાણિત નકલ તુરંત મેળવો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "CPA_2019", section_or_article: "Section 34, 35, 41 & 69", title_en: "Consumer Court Limits (50L / 2Cr) & e-Daakhil", title_gu: "ગ્રાહક અદાલત (₹50 લાખ સુધી જિલ્લા કમિશન) અને e-Daakhil ઓનલાઇન ફરિયાદ", citizen_meaning_gu: "₹50 લાખ સુધી જિલ્લા ગ્રાહક અદાલતમાં પોતાના શહેરમાંથી edaakhil.nic.in પર ઓનલાઇન ફરિયાદ થઈ શકે (2 વર્ષ મર્યાદા; 45 દિવસમાં અપીલ).", practical_rights_gu: "બિલ, પેમેન્ટ પ્રૂફ અને લેખિત ફરિયાદની નકલ સાથે વકીલ વગર પણ અરજી થઈ શકે." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "RERA_2016", section_or_article: "Section 18 & 31", title_en: "RERA Builder Delay Refund + Interest", title_gu: "RERA કલમ 18 — બિલ્ડર મોડું કરે તો પૂરું રિફંડ + વ્યાજ અથવા દર મહિને વ્યાજ", citizen_meaning_gu: "બિલ્ડર નક્કી તારીખે કબજો ન આપે તો પૂરા પૈસા વ્યાજ સાથે પાછા લેવાનો અથવા દર મહિને વ્યાજ મેળવવાનો અબાધિત હક (Newtech Promoters 2021).", practical_rights_gu: "gujrera.gujarat.gov.in પર એગ્રીમેન્ટ અને પેમેન્ટ રસીદો સાથે ફરિયાદ કરો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "LABOUR_ACTS", section_or_article: "Gratuity & Unpaid Salary Recovery", title_en: "Gratuity After 5 Yrs (4 Yrs 240d) & 10% Interest", title_gu: "બાકી પગાર વસૂલાત અને 5 વર્ષ (4 વર્ષ 240 દિવસ) પછી 10% વ્યાજ સહિત ગ્રેચ્યુઇટી", citizen_meaning_gu: "10+ કર્મચારી ધરાવતી સંસ્થામાં 5 વર્ષની નોકરી પછી ગ્રેચ્યુઇટી ફરજિયાત; 30 દિવસથી વધુ વિલંબ પર 10% વ્યાજ.", practical_rights_gu: "લેબર કમિશનર / Controlling Authority સમક્ષ અરજી કરો." },
+      { jurisdiction_level: "STATE", state_name: "GUJARAT", act_short_name: "TPA_GUJ_RENT", section_or_article: "Section 106 & Due Process Eviction", title_en: "Tenant Protection Against Forcible Eviction", title_gu: "ભાડૂઆત સુરક્ષા: કોર્ટ હુકમ વગર બળજબરીથી ખાલી કરાવવા કે પાણી-વીજળી કાપવા પર પ્રતિબંધ", citizen_meaning_gu: "મકાનમાલિક સિવિલ કોર્ટના હુકમ વગર સામાન બહાર ફેંકી ન શકે કે લાઇટ-પાણી કાપી ન શકે (Krishna Ram Mahale 1989).", practical_rights_gu: "સિવિલ કોર્ટમાંથી તાત્કાલિક Injunction (મનાઈ હુકમ) લો." },
+      { jurisdiction_level: "CENTRAL", state_name: "ALL_INDIA", act_short_name: "LSA_ACT_1987", section_or_article: "Section 12 & 13", title_en: "100% Free Advocate & Court Fee Waiver (DLSA 15100)", title_gu: "મફત વકીલ અને કોર્ટ ફી માફીનો કાયદેસર હક (DLSA 15100)", citizen_meaning_gu: "મહિલા, બાળક, SC/ST, કામદાર, કસ્ટડીમાં રહેલ વ્યક્તિ અને ₹3 લાખથી ઓછી આવક ધરાવતા નાગરિકને 100% મફત વકીલ.", practical_rights_gu: "15100 પર કોલ કરો અથવા જિલ્લા કોર્ટ DLSA કચેરીમાં અરજી કરો." }
     ];
 
     const BUILTIN_PRECEDENTS = [
+      { case_code: "SC_NEWTECH_PROMOTERS_2021", case_name: "Newtech Promoters and Developers Pvt. Ltd. v. State of U.P.", judgment_year: 2021, bench_strength: "3-Judge Bench", legal_domain: "RERA Sec 18 Unqualified Refund", ratio_decidendi_en: "Allottee has an unqualified right under RERA Sec 18 to 100% refund with interest when builder fails to deliver possession on time.", citizen_impact_gu: "બિલ્ડર નક્કી તારીખે કબજો ન આપે તો પૂરા પૈસા વ્યાજ સાથે પાછા લેવાનો અબાધિત હક છે.", linked_provisions: ["RERA_2016: Sec 18 & 31"] },
+      { case_code: "SC_BABU_VENKATESH_2022", case_name: "Babu Venkatesh v. State of Karnataka", judgment_year: 2022, bench_strength: "2-Judge Bench", legal_domain: "Mandatory SP Notice & Affidavit Before 175(3)", ratio_decidendi_en: "Prior application to SHO & SP plus a sworn affidavit are mandatory before a Magistrate orders FIR/investigation under BNSS Sec 175(3).", citizen_impact_gu: "મેજિસ્ટ્રેટ પાસે FIR ઓર્ડર લેવા પહેલાં SP ને અરજી અને કોર્ટમાં સોગંદનામું ફરજિયાત છે.", linked_provisions: ["BNSS_2023: Sec 175(3)"] },
+      { case_code: "SC_WHIRLPOOL_CORP_1998", case_name: "Whirlpool Corporation v. Registrar of Trade Marks", judgment_year: 1998, bench_strength: "2-Judge Bench", legal_domain: "Art 226 Direct High Court Writ Exceptions", ratio_decidendi_en: "Alternative remedy does not bar Article 226 writ where Fundamental Rights or Natural Justice are violated or action lacks jurisdiction.", citizen_impact_gu: "નોટિસ/સાંભળ્યા વગર એકતરફી આદેશ કે મૂળભૂત અધિકાર ભંગમાં સીધી હાઈકોર્ટ રિટ થઈ શકે.", linked_provisions: ["COI: Art 226"] },
+      { case_code: "SC_KRISHNA_RAM_MAHALE_1989", case_name: "Krishna Ram Mahale v. Shobha Venkat Rao", judgment_year: 1989, bench_strength: "2-Judge Bench", legal_domain: "No Forcible Eviction Without Due Process", ratio_decidendi_en: "Even a true owner/landlord cannot forcibly dispossess a person in settled possession without due process of law.", citizen_impact_gu: "કોર્ટના હુકમ વગર મકાનમાલિક ભાડૂઆતને બળજબરીથી કાઢી શકતા નથી.", linked_provisions: ["TPA_GUJ_RENT: Sec 106"] },
+      { case_code: "SC_MANMOHAN_NANDA_2021", case_name: "Manmohan Nanda v. United India Assurance Co. Ltd.", judgment_year: 2021, bench_strength: "2-Judge Bench", legal_domain: "Health Insurance Claim Repudiation Shield", ratio_decidendi_en: "Insurer cannot repudiate a valid health claim on hyper-technical grounds or disclosed pre-existing conditions.", citizen_impact_gu: "વીમા કંપની ટેકનિકલ બહાના હેઠળ સાચો મેડિક્લેમ નકારી શકે નહીં.", linked_provisions: ["INSURANCE_MED", "CPA_2019"] },
+      { case_code: "SC_AMARDEEP_SINGH_2017", case_name: "Amardeep Singh v. Harveen Kaur", judgment_year: 2017, bench_strength: "2-Judge Bench", legal_domain: "Mutual Consent Divorce 6m Waiver", ratio_decidendi_en: "6-month cooling-off period under HMA Sec 13B(2) is directory and can be waived by Family Court once alimony/custody are settled.", citizen_impact_gu: "પરસ્પર સંમતિથી છૂટાછેડામાં સમાધાન થઈ ગયું હોય તો 6 મહિનાનો રાહ જોવાનો સમય કોર્ટ માફ કરી શકે.", linked_provisions: ["HMA_1955: Sec 13 & 13B"] },
+      { case_code: "SC_VINEETA_SHARMA_2020", case_name: "Vineeta Sharma v. Rakesh Sharma", judgment_year: 2020, bench_strength: "3-Judge Bench", legal_domain: "Daughter Equal Coparcenary Right", ratio_decidendi_en: "Daughters have equal coparcenary birthright in ancestral property under HSA Sec 6 regardless of whether father was alive in 2005.", citizen_impact_gu: "વડીલોપાર્જિત મિલકતમાં દીકરીનો દીકરા જેટલો જ જન્મસિદ્ધ સમાન હિસ્સો છે.", linked_provisions: ["HSA_1956: Sec 6 & 14"] },
+      { case_code: "SC_GAURAV_NAGPAL_2009", case_name: "Gaurav Nagpal v. Sumedha Nagpal", judgment_year: 2009, bench_strength: "2-Judge Bench", legal_domain: "Child Custody Welfare Paramount", ratio_decidendi_en: "Welfare of the minor child is the paramount consideration in custody disputes, overriding strict parental claims.", citizen_impact_gu: "બાળકની કસ્ટડીમાં માતા-પિતાના દાવા કરતાં બાળકનું હિત સર્વોપરી ગણાય છે.", linked_provisions: ["GWA_1890: Sec 7, 12 & 25"] },
+      { case_code: "SC_KAHKASHAN_KAUSAR_2022", case_name: "Kahkashan Kausar @ Sonam v. State of Bihar", judgment_year: 2022, bench_strength: "2-Judge Bench", legal_domain: "False 498A / BNS 85 Omnibus Allegations", ratio_decidendi_en: "Vague and omnibus 498A / BNS 85 allegations against distant in-laws without specific overt acts are liable to be quashed.", citizen_impact_gu: "ચોક્કસ ભૂમિકા વગર દૂરના સાસરિયા સામે મૂકાયેલી મોઘમ 498A/BNS 85 FIR હાઈકોર્ટ રદ કરી શકે.", linked_provisions: ["BNS_2023: Sec 85 & 86", "BNSS_2023: Sec 528"] },
+      { case_code: "SC_PRATIBHA_RANI_1985", case_name: "Pratibha Rani v. Suraj Kumar", judgment_year: 1985, bench_strength: "3-Judge Bench", legal_domain: "Absolute Ownership of Stridhan", ratio_decidendi_en: "Woman is absolute owner of Stridhan under HSA Sec 14; refusal to return Stridhan is Criminal Breach of Trust.", citizen_impact_gu: "દાગીના અને સ્ત્રીધન પર સ્ત્રીનો પૂર્ણ માલિકી હક છે; પરત ન આપે તો વિશ્વાસઘાતનો ગુનો બને.", linked_provisions: ["HSA_1956: Sec 6 & 14", "BNS_2023: Sec 316"] },
       { case_code: "SC_VIHAAN_KUMAR_2025", case_name: "Vihaan Kumar v. State of Haryana", judgment_year: 2025, bench_strength: "2-Judge Bench", legal_domain: "Mandatory Grounds of Arrest (Art 22(1))", ratio_decidendi_en: "Communicating specific Grounds of Arrest to the arrested person is mandatory under Art 22(1); Arrest Memo/Remand Report do not suffice; breach vitiates arrest & remand.", citizen_impact_gu: "ધરપકડના ચોક્કસ કારણો જણાવ્યા વગર ધરપકડ અને રિમાન્ડ બંને ગેરકાયદે ઠરે છે — સાબિત કરવાનો બોજ પોલીસ પર છે.", linked_provisions: ["COI: Art 22", "BNSS_2023: Sec 47"] },
       { case_code: "SC_DELHI_RACE_CLUB_2024", case_name: "Delhi Race Club (1940) Ltd. v. State of Uttar Pradesh", judgment_year: 2024, bench_strength: "2-Judge Bench", legal_domain: "Cheating (BNS 318) vs Breach of Trust (BNS 316)", ratio_decidendi_en: "Cheating (BNS 318/IPC 420) and Criminal Breach of Trust (BNS 316/IPC 406) are mutually antithetical and cannot coexist on the same facts; unpaid invoices are civil.", citizen_impact_gu: "એક જ વેપારી વ્યવહારમાં 406/316 અને 420/318 સાથે ન લાગી શકે — બાકી બિલની ઉઘરાણી સિવિલ કેસ છે.", linked_provisions: ["BNS_2023: Sec 318", "BNS_2023: Sec 316", "BNSS_2023: Sec 528"] },
       { case_code: "SC_PRABIR_PURKAYASTHA_2024", case_name: "Prabir Purkayastha v. State (NCT of Delhi)", judgment_year: 2024, bench_strength: "2-Judge Bench", legal_domain: "Written Grounds of Arrest", ratio_decidendi_en: "Grounds of arrest must be communicated in writing to the arrested person to enable effective opposition to remand; violation invalidates arrest & remand.", citizen_impact_gu: "ધરપકડના કારણો લેખિતમાં ન અપાય તો ધરપકડ અને રિમાન્ડ રદ થઈ શકે.", linked_provisions: ["COI: Art 22", "BNSS_2023: Sec 47"] },
@@ -1135,7 +1174,12 @@
       { rule_code: "LIM_GUJ_LAND_GRAB_APPEAL_30", category: "Land / Revenue", act_and_section: "Gujarat Land Grabbing Act 2020 Sec 12A", title_en: "Gujarat Land Grabbing -> High Court Appeal", title_gu: "ગુજરાત લેન્ડ ગ્રેબિંગ હાઈકોર્ટ અપીલ (30 દિવસ)", deadline_days: 30, deadline_display_gu: "30 દિવસ", trigger_event_gu: "સ્પેશિયલ કોર્ટના આખરી હુકમની તારીખથી 30 દિવસ.", condonation_note_gu: "કલમ 12A હેઠળ ગુજરાત હાઈકોર્ટમાં અપીલ થાય." },
       { rule_code: "LIM_CIVIL_CANCEL_DEED_3YRS", category: "Land / Revenue", act_and_section: "Limitation Act Art 59 & SRA Sec 31", title_en: "Civil Suit: Forged Sale Deed Cancellation", title_gu: "નકલી દસ્તાવેજ રદ કરવાનો સિવિલ દાવો (3 વર્ષ)", deadline_days: 1095, deadline_display_gu: "3 વર્ષ (1095 દિવસ)", trigger_event_gu: "નકલી દસ્તાવેજની જાણ પ્રથમ વખત થયાની તારીખથી 3 વર્ષ.", condonation_note_gu: "રજિસ્ટર્ડ દસ્તાવેજ રદ કરવાની સત્તા ફક્ત સિવિલ કોર્ટ પાસે જ છે." },
       { rule_code: "LIM_CONSUMER_CPA_2YRS", category: "Consumer", act_and_section: "CPA 2019 Sec 69", title_en: "Consumer Complaint (2 Years)", title_gu: "ગ્રાહક અદાલત e-Daakhil (2 વર્ષ)", deadline_days: 730, deadline_display_gu: "2 વર્ષ (730 દિવસ)", trigger_event_gu: "ખામી કે છેતરપિંડીનું કારણ ઊભું થયાની તારીખથી.", condonation_note_gu: "વાજબી કારણ દર્શાવીને કમિશન વિલંબ માફ કરી શકે." },
-      { rule_code: "LIM_BNSS144_ARREARS_1YR", category: "Family / Maintenance", act_and_section: "BNSS 2023 Sec 144(3)", title_en: "Maintenance Arrears Recovery (1 Year)", title_gu: "બાકી ભરણપોષણ વસૂલાત (1 વર્ષ)", deadline_days: 365, deadline_display_gu: "1 વર્ષ (365 દિવસ)", trigger_event_gu: "રકમ બાકી પડ્યાની તારીખથી 1 વર્ષ.", condonation_note_gu: "1 વર્ષથી વધુ જૂની બાકી રકમ માટે વોરંટમાં અડચણ આવે." }
+      { rule_code: "LIM_BNSS144_ARREARS_1YR", category: "Family / Maintenance", act_and_section: "BNSS 2023 Sec 144(3)", title_en: "Maintenance Arrears Recovery (1 Year)", title_gu: "બાકી ભરણપોષણ વસૂલાત (1 વર્ષ)", deadline_days: 365, deadline_display_gu: "1 વર્ષ (365 દિવસ)", trigger_event_gu: "રકમ બાકી પડ્યાની તારીખથી 1 વર્ષ.", condonation_note_gu: "1 વર્ષથી વધુ જૂની બાકી રકમ માટે વોરંટમાં અડચણ આવે." },
+      { rule_code: "LIM_FCA_19_APPEAL_30", category: "Family / Maintenance", act_and_section: "Family Courts Act 1984 Sec 19(3)", title_en: "Family Court Order -> High Court Appeal", title_gu: "ફેમિલી કોર્ટ આખરી હુકમ સામે હાઈકોર્ટ અપીલ (30 દિવસ)", deadline_days: 30, deadline_display_gu: "30 દિવસ", trigger_event_gu: "ફેમિલી કોર્ટનો આખરી હુકમ પસાર થાય તે તારીખથી 30 દિવસ.", condonation_note_gu: "આંતરિક (Interlocutory) હુકમ સામે Article 227 પિટિશન થાય." },
+      { rule_code: "LIM_PWDVA_29_APPEAL_30", category: "Family / Maintenance", act_and_section: "PWDVA 2005 Sec 29", title_en: "DV Act Magistrate Order -> Sessions Appeal", title_gu: "ઘરેલુ હિંસા (DV Act) હુકમ સામે સેશન્સ અપીલ (30 દિવસ)", deadline_days: 30, deadline_display_gu: "30 દિવસ", trigger_event_gu: "મેજિસ્ટ્રેટનો હુકમ બજાવ્યાની તારીખથી 30 દિવસ.", condonation_note_gu: "વાજબી કારણે સેશન્સ કોર્ટ વિલંબ માફ કરી શકે." },
+      { rule_code: "LIM_HMA_13B_MOTION_18M", category: "Family / Maintenance", act_and_section: "HMA 1955 Sec 13B(2)", title_en: "Mutual Divorce 2nd Motion (6-18 Months)", title_gu: "પરસ્પર સંમતિ છૂટાછેડા બીજી મોશન (6 થી 18 મહિના)", deadline_days: 540, deadline_display_gu: "6 થી 18 મહિના (6m માફ થઈ શકે)", trigger_event_gu: "પ્રથમ મોશન અરજી દાખલ કર્યાની તારીખથી 6 થી 18 મહિના.", condonation_note_gu: "Amardeep Singh (2017) મુજબ 6 મહિનાનો રાહ જોવાનો સમય માફ થઈ શકે." },
+      { rule_code: "LIM_CPA_41_APPEAL_45", category: "Consumer", act_and_section: "Consumer Protection Act 2019 Sec 41", title_en: "District Consumer Commission -> State Appeal", title_gu: "જિલ્લા ગ્રાહક અદાલત હુકમ સામે રાજ્ય કમિશન અપીલ (45 દિવસ)", deadline_days: 45, deadline_display_gu: "45 દિવસ", trigger_event_gu: "જિલ્લા ગ્રાહક કમિશનનો હુકમ મળ્યાની તારીખથી 45 દિવસ.", condonation_note_gu: "વાજબી કારણે રાજ્ય કમિશન વિલંબ માફ કરી શકે." },
+      { rule_code: "LIM_GRATUITY_APPEAL_60", category: "Labour / Employment", act_and_section: "Payment of Gratuity Act 1972 Sec 7(7)", title_en: "Gratuity Authority Order -> Appeal (60 Days)", title_gu: "ગ્રેચ્યુઇટી ઓથોરિટી હુકમ સામે અપીલ (60 દિવસ)", deadline_days: 60, deadline_display_gu: "60 દિવસ", trigger_event_gu: "કંટ્રોલિંગ ઓથોરિટીનો હુકમ મળ્યાની તારીખથી 60 દિવસ.", condonation_note_gu: "30 દિવસથી વધુ વિલંબ બદલ 10% વ્યાજ મળવાપાત્ર છે." }
     ];
 
     let attachments = [];
@@ -1158,7 +1202,7 @@
 
     const LS_URL = "ss_supabase_url";
     const LS_KEY = "ss_supabase_key";
-    const LS_VAULT = "ss_offline_vault_v3_3";
+    const LS_VAULT = "ss_offline_vault_v3_4";
     const LS_HISTORY = "ss_case_history_v3";
     const LS_SESSION = "ss_anon_session";
     const LS_LANG = "ss_saral_lang_v3_2";
@@ -1302,7 +1346,7 @@
         return;
       }
       statusEl.style.color = "#fde68a";
-      statusEl.textContent = "⏳ Connecting to samvidhan-brain v3.3.0 APEX...";
+      statusEl.textContent = "⏳ Connecting to samvidhan-brain v3.4.0 ULTRA APEX...";
       try {
         const headers = { "Content-Type": "application/json" };
         if (rawKey) { headers["apikey"] = rawKey; headers["Authorization"] = "Bearer " + rawKey; }
@@ -1333,7 +1377,7 @@
       localStorage.setItem(LS_KEY, key);
       closeConfigModal();
       checkConfigBanner();
-      showToast("Backend saved! Syncing v3.3.0 APEX Vault...");
+      showToast("Backend saved! Syncing v3.4.0 ULTRA APEX Vault...");
       await syncVaultFromBackend(true);
     }
 
@@ -1612,15 +1656,113 @@
       }
     }
 
+    function parseStreamLayersClient(rawText) {
+      const grab = (tag) => {
+        const re = new RegExp(`<<<${tag}_START>>>([\\s\\S]*?)(?:<<<${tag}_END>>>|(?=<<<(?:SARAL|DIALOGUE|JUDICIAL|DRAFT)_START>>>)|$)`, "i");
+        const m = rawText.match(re);
+        return m ? m[1].trim() : "";
+      };
+      const saral = grab("SARAL");
+      const dialogue = grab("DIALOGUE");
+      const judicial = grab("JUDICIAL");
+      const draft = stripMarkdownToPlainText(grab("DRAFT"));
+      const fallback = rawText.replace(/<<<(?:SARAL|DIALOGUE|JUDICIAL|DRAFT)_(?:START|END)>>>/gi, "").trim();
+      return { saral, dialogue, judicial, draft, fallback };
+    }
+
+    function renderStreamingSkeleton(meta, liveRawText) {
+      const box = document.getElementById("resultContainer");
+      box.style.display = "block";
+      const parsed = parseStreamLayersClient(liveRawText);
+
+      let sosHtml = "";
+      if (meta.urgencyLevel === "CRITICAL_SOS" || meta.urgencyLevel === "HIGH") {
+        const helplines = Array.isArray(meta.helplines) && meta.helplines.length ? meta.helplines : ["112", "15100"];
+        sosHtml = `
+          <div class="sos-banner">
+            <h3>🚨 ${meta.urgencyLevel === "CRITICAL_SOS" ? "CRITICAL SOS — Immediate Helplines" : "High-Priority Legal Action"}</h3>
+            <div class="helpline-row">
+              ${helplines.map((h) => `<a class="call-btn" href="tel:${escapeHtml(h)}">📞 Call ${escapeHtml(h)}</a>`).join("")}
+            </div>
+          </div>`;
+      }
+
+      let limitsHtml = "";
+      if (Array.isArray(meta.matchedLimitations) && meta.matchedLimitations.length > 0) {
+        limitsHtml = `
+          <div class="limit-alert-box">
+            <strong>⏳ Statutory Deadlines Detected (Law Vault → Deadlines ma exact tarikh gano):</strong>
+            <ul style="margin:5px 0 0; padding-left:18px;">
+              ${meta.matchedLimitations.map((m) => `<li><strong>${escapeHtml(m.act_and_section)}:</strong> ${escapeHtml(m.deadline_display_gu)} — ${escapeHtml(m.trigger_event_gu)}</li>`).join("")}
+            </ul>
+          </div>`;
+      }
+
+      const saralHtml = parsed.saral
+        ? renderMarkdown(parsed.saral) + '<span class="stream-cursor"></span>'
+        : (parsed.fallback ? renderMarkdown(parsed.fallback) + '<span class="stream-cursor"></span>' : '<p style="color:var(--gold-bright);">⚡ Live judicial synthesis streaming...<span class="stream-cursor"></span></p>');
+
+      const dialogueHtml = parsed.dialogue
+        ? renderMarkdown(parsed.dialogue)
+        : '<p style="color:var(--muted); font-size:13px;">🎤 Generating exact courtroom &amp; police confrontation responses...</p>';
+
+      const judicialHtml = parsed.judicial
+        ? renderMarkdown(parsed.judicial)
+        : '<p style="color:var(--muted); font-size:13px;">⚖️ Compiling PhD IRAC, Prima Facie Ingredients &amp; Supreme Court Ratio...</p>';
+
+      const draftHtml = parsed.draft
+        ? `<div class="draft-studio"><textarea style="min-height:220px; font-size:13px;">${escapeHtml(parsed.draft)}</textarea></div>`
+        : '<p style="color:var(--muted); font-size:13px;">📝 Drafting court-ready plain-text application...</p>';
+
+      if (!document.getElementById("streamCardRoot")) {
+        box.innerHTML = `
+          ${sosHtml}
+          <div id="streamCardRoot" class="card">
+            <div class="meta-badges">
+              <span class="badge verified">⚡ Live Streaming (${meta.verifiedLawsCount || 0} Laws + ${meta.verifiedPrecedentsCount || 0} SC)</span>
+              <span class="badge">📍 ${escapeHtml(meta.stateJurisdiction || "GUJARAT")}</span>
+              <span class="badge">📅 ${escapeHtml(meta.incidentDateEra || "POST_JULY_2024")}</span>
+              ${meta.disputeDomain ? `<span class="badge">🏛️ ${escapeHtml(meta.disputeDomain)}</span>` : ""}
+            </div>
+            ${limitsHtml}
+            <div class="layer-tabs">
+              <button id="lbtn-saral" class="layer-btn active" onclick="switchResultLayer('saral')">⚡ Saral Saar</button>
+              <button id="lbtn-dialogue" class="layer-btn" onclick="switchResultLayer('dialogue')">🎤 Bolva No Jawab</button>
+              <button id="lbtn-judicial" class="layer-btn" onclick="switchResultLayer('judicial')">⚖️ PhD IRAC</button>
+              <button id="lbtn-draft" class="layer-btn" onclick="switchResultLayer('draft')">📝 Formal Draft</button>
+            </div>
+            <div id="lpane-saral" class="layer-pane active"><div id="stream-saral-body" class="md-output">${saralHtml}</div></div>
+            <div id="lpane-dialogue" class="layer-pane"><div id="stream-dialogue-body" class="md-output">${dialogueHtml}</div></div>
+            <div id="lpane-judicial" class="layer-pane"><div id="stream-judicial-body" class="md-output">${judicialHtml}</div></div>
+            <div id="lpane-draft" class="layer-pane"><div id="stream-draft-body">${draftHtml}</div></div>
+          </div>`;
+        box.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        const sEl = document.getElementById("stream-saral-body");
+        const dEl = document.getElementById("stream-dialogue-body");
+        const jEl = document.getElementById("stream-judicial-body");
+        const drEl = document.getElementById("stream-draft-body");
+        if (sEl) sEl.innerHTML = saralHtml;
+        if (dEl) dEl.innerHTML = dialogueHtml;
+        if (jEl) jEl.innerHTML = judicialHtml;
+        if (drEl) drEl.innerHTML = draftHtml;
+      }
+    }
+
     async function runAnalysis(isFollowUp = false) {
       stopSpeechReadout();
       const endpoint = getEndpoint();
       if (!endpoint) { openConfigModal(); showToast("Pehla Supabase URL connect karo"); return; }
       if (!navigator.onLine) { showToast("Internet bandh che — Offline SOS, Deadlines & BSA 63 Hasher vapro!"); switchTab("tab-sos"); return; }
 
-      const text = isFollowUp
+      let text = isFollowUp
         ? (document.getElementById("followUpInput")?.value || "").trim()
         : document.getElementById("queryInput").value.trim();
+      if (!isFollowUp && !text && window._lastAttemptedQuery) {
+        text = window._lastAttemptedQuery;
+        document.getElementById("queryInput").value = text;
+      }
+      if (!isFollowUp && text) window._lastAttemptedQuery = text;
       const state = document.getElementById("stateSelect").value;
       const preferredLang = document.getElementById("langSelect").value || "GUJARATI_SCRIPT";
 
@@ -1646,6 +1788,7 @@
           headers: getHeaders(),
           body: JSON.stringify({
             action: "analyze",
+            stream: true,
             state,
             preferredLang,
             text,
@@ -1660,6 +1803,79 @@
           }),
           signal: activeAbortController.signal
         });
+
+        const contentType = (res.headers.get("content-type") || "").toLowerCase();
+
+        // Real-Time SSE Streaming Path (Gemini / ChatGPT live speed!)
+        if (res.ok && contentType.includes("text/event-stream") && res.body) {
+          const reader = res.body.getReader();
+          const decoder = new TextDecoder();
+          let sseBuffer = "";
+          let currentEvent = "message";
+          let liveMeta = { stateJurisdiction: state };
+          let liveRawText = "";
+          let finalPayload = null;
+          let firstChunkShown = false;
+
+          while (true) {
+            const { value, done } = await reader.read();
+            if (done) break;
+            sseBuffer += decoder.decode(value, { stream: true });
+            const lines = sseBuffer.split(/\r?\n/);
+            sseBuffer = lines.pop() || "";
+
+            for (const rawLine of lines) {
+              const line = rawLine.trim();
+              if (!line) { currentEvent = "message"; continue; }
+              if (line.startsWith("event:")) {
+                currentEvent = line.slice(6).trim();
+                continue;
+              }
+              if (line.startsWith("data:")) {
+                const jsonPart = line.slice(5).trim();
+                if (!jsonPart) continue;
+                let obj = null;
+                try { obj = JSON.parse(jsonPart); } catch { continue; }
+
+                if (currentEvent === "meta") {
+                  liveMeta = obj;
+                  renderStreamingSkeleton(liveMeta, "");
+                } else if (currentEvent === "chunk" && obj?.text) {
+                  if (!firstChunkShown) {
+                    firstChunkShown = true;
+                    stopPassAnimation();
+                  }
+                  liveRawText += obj.text;
+                  renderStreamingSkeleton(liveMeta, liveRawText);
+                } else if (currentEvent === "done") {
+                  finalPayload = obj;
+                } else if (currentEvent === "error") {
+                  throw new Error(obj?.error || "Streaming analysis error");
+                }
+              }
+            }
+          }
+
+          clearTimeout(timeoutId);
+          if (!finalPayload) throw new Error("Stream ended before final verification packet.");
+
+          activeFollowUpHistory.push({ role: "user", content: text.slice(0, 800) });
+          activeFollowUpHistory.push({ role: "assistant", content: (finalPayload.saralSummary || finalPayload.advisorResponse || "").slice(0, 800) });
+          activeFollowUpHistory = activeFollowUpHistory.slice(-4);
+
+          lastResult = { ...finalPayload, queryText: text || "[Uploaded Evidence]", createdAt: new Date().toISOString() };
+          renderResult(lastResult);
+          saveToHistory(lastResult);
+
+          if (!isFollowUp) {
+            attachments.forEach((a) => { if (a.previewUrl && a.previewUrl.startsWith("blob:")) URL.revokeObjectURL(a.previewUrl); });
+            attachments = [];
+            renderAttachments();
+          }
+          return;
+        }
+
+        // Classic JSON Fallback Path
         clearTimeout(timeoutId);
         const data = await res.json();
         if (!res.ok || data.error) throw new Error(data.details || data.error || ("HTTP " + res.status));
@@ -1940,6 +2156,7 @@
 
           <div id="lpane-dialogue" class="layer-pane">
             <div class="tts-bar">
+              <button type="button" class="btn-emerald" style="padding:5px 10px; font-size:11.5px;" onclick="copyAdhikarCard()">🪪 Copy Adhikar Card</button>
               <button type="button" class="btn-secondary" style="padding:5px 10px; font-size:11.5px;" onclick="speakLayerText('dialogue')">🔊 Sambhlo / Stop</button>
             </div>
             <div class="md-output">${dialogueMd ? renderMarkdown(dialogueMd) : '<p style="color:var(--muted); font-size:13px;">Navo sawal run karsho etle Police / Judge / Bank samne bolva na exact kaydesar shabd ahi aavi jase.</p>'}</div>
@@ -1996,6 +2213,19 @@
       if (area) area.value = out;
     }
 
+    function copyAdhikarCard() {
+      if (!lastResult) return;
+      const laws = (lastResult.citationAudit?.verifiedCitations || []).join(", ") || "Constitution of India & BNSS/BNS/BSA";
+      const sc = (lastResult.citationAudit?.verifiedPrecedents || []).join("; ") || "Binding Supreme Court Precedents";
+      const dlg = stripMarkdownToPlainText(lastResult.dialogueShield || lastResult.saralSummary || "").slice(0, 1400);
+      const cardTxt = `⚖️ SAMVIDHAN SHILP — NAGRIK ADHIKAR CARD (${lastResult.stateJurisdiction || "GUJARAT"})\n` +
+        `📜 Applicable Laws: ${laws}\n` +
+        `🏛️ SC Precedents: ${sc}\n` +
+        `📞 Helplines: 112 (Police) | 181 (Women) | 1930 (Cyber) | 15100 (Free Legal Aid)\n` +
+        `----------------------------------------\n${dlg}`;
+      navigator.clipboard.writeText(cardTxt).then(() => showToast("🪪 Nagrik Adhikar Card copy thai gayu — officer/WhatsApp par mokli shako cho!"));
+    }
+
     function copyQuickDraft() {
       const area = document.getElementById("quickDraftArea");
       if (!area || !area.value.trim()) return;
@@ -2010,7 +2240,7 @@
     function shareWhatsApp() {
       if (!lastResult?.advisorResponse) return;
       const body = lastResult.saralSummary || lastResult.advisorResponse;
-      const snippet = "⚖️ *Samvidhan Shilp v3.3.0 APEX Report*\n\n" + body.slice(0, 1800);
+      const snippet = "⚖️ *Samvidhan Shilp v3.4.0 ULTRA APEX Report*\n\n" + body.slice(0, 1800);
       window.open("https://wa.me/?text=" + encodeURIComponent(snippet), "_blank");
     }
 
@@ -2097,7 +2327,7 @@
     async function syncVaultFromBackend(notify = false) {
       const endpoint = getEndpoint();
       if (!endpoint || !navigator.onLine) {
-        if (notify) showToast("Offline chho — Built-in v3.3.0 APEX Vault active che");
+        if (notify) showToast("Offline chho — Built-in v3.4.0 ULTRA APEX Vault active che");
         return;
       }
       try {
@@ -2295,6 +2525,14 @@
         text = `Date: ${today}\nPlace: ${place}\nBY REGISTERED POST A.D. / SPEED POST\n\nTo,\n${auth}\n${place}\n\nSubject: Statutory Demand Notice under Section 138(b) of the Negotiable Instruments Act, 1881 for Dishonour of Cheque\n\nSir/Madam,\n\nI, ${name} (Mobile: ${phone}), residing at ${place}, hereby serve this formal statutory demand notice upon you:\n\n1. Cheque & Dishonour Details (Cheque No., Date, Amount, Bank Name & Return Memo Date):\n${details}\n\n2. The said cheque issued towards discharge of a legally enforceable debt/liability was presented within validity and returned dishonoured as per the Bank Return Memo.\n3. You are hereby called upon to pay the full cheque amount within 15 (fifteen) days from receipt of this notice, failing which I shall be constrained to initiate criminal prosecution under Section 138/142 of the NI Act, 1881 before the competent Magistrate Court at your sole risk and cost.\n\n(Note: Verify exact dates and amount with an advocate before dispatch.)\n\nYours faithfully,\n${name}\nMobile: ${phone}`;
       } else if (tpl === "rts_108") {
         text = `તારીખ: ${today}\nસ્થળ: ${place}\n\nપ્રતિ,\nમાનનીય નાયબ કલેક્ટર શ્રી / પ્રાંત અધિકારી શ્રી,\n${auth}, ${place}\n\nવિષય: ગુજરાત જમીન મહેસૂલ નિયમ 1972 ના નિયમ 108(5) તથા GLRC કલમ 203 અને 135D હેઠળ ગેરકાયદે ફેરફાર નોંધ રદ કરવા RTS અપીલ.\n\nમાનનીય સાહેબ શ્રી,\n\nહું અપીલકર્તા ${name} (મોબાઇલ: ${phone}), રહે. ${place}, નમ્ર રજૂઆત કરું છું કે:\n1. જમીન અને નોંધ વિગત (ગામ, સર્વે/બ્લોક નં., હક્ક પત્રક નોંધ નં.): ${details}\n2. ગુજરાત જમીન મહેસૂલ કાયદાની કલમ 135D મુજબ ફરજિયાત નોટિસ બજાવ્યા વગર એકતરફી રીતે ઉપરોક્ત ફેરફાર નોંધ પ્રમાણિત કરી દેવામાં આવી છે, જે કુદરતી ન્યાયના સિદ્ધાંત વિરુદ્ધ છે.\n3. માટે નમ્ર વિનંતી છે કે નિયમ 108(5) હેઠળ આ RTS અપીલ દાખલ કરી, તકરારી નોંધ રદ કરવા અને આખરી નિર્ણય સુધી 7/12 માં વધુ ફેરફાર ન થાય તેવો વચગાળાનો હુકમ કરવા કૃપા કરશો જી.\n\n(નોંધ: નકલી વેચાણ દસ્તાવેજ રદ કરવા માટે સમાંતર સિવિલ કોર્ટમાં Specific Relief Act Sec 31 હેઠળ દાવો અને જરૂરી હોય તો જિલ્લા કલેક્ટર સમક્ષ ગુજરાત લેન્ડ ગ્રેબિંગ એક્ટ 2020 હેઠળ અરજી કરવી.)\n\nઆપનો વિશ્વાસુ,\n${name}\nમોબાઇલ: ${phone}`;
+      } else if (tpl === "family_maint_dv") {
+        text = `તારીખ: ${today}\nસ્થળ: ${place}\n\nસમક્ષ,\nમાનનીય ફેમિલી કોર્ટ / જ્યુડિશિયલ મેજિસ્ટ્રેટ ફર્સ્ટ ક્લાસ (JMFC),\n${place}\n\nવિષય: BNSS 2023 કલમ 144 તથા ઘરેલુ હિંસા અધિનિયમ (PWDVA) 2005 ની કલમ 12, 18, 19 અને 20 હેઠળ વચગાળાના ભરણપોષણ, રહેઠાણ અને સ્ત્રીધન પરત મેળવવા અરજી.\n\nઅરજદાર: ${name} (મોબાઇલ: ${phone}), રહે. ${place}\nવિરુદ્ધ\nસામાવાળા: ${auth}, રહે. ${place}\n\nમાનનીય સાહેબ શ્રી,\n\nઅરજદાર આથી નમ્ર રજૂઆત કરે છે કે:\n1. લગ્ન અને ઘરેલુ વિવાદની વિગત: ${details}\n2. અરજદાર પાસે સ્વતંત્ર અને પૂરતી આવકનું સાધન નથી, જ્યારે સામાવાળા સક્ષમ હોવા છતાં ભરણપોષણ આપતા નથી અને અરજદારના દાગીના/સ્ત્રીધન (HSA Sec 14 / Pratibha Rani ચુકાદો) ગેરકાયદેસર રીતે પોતાની પાસે રાખી મૂક્યા છે.\n3. સુપ્રીમ કોર્ટના Rajnesh v. Neha (2020) ચુકાદા મુજબ અરજી દાખલ કર્યાની તારીખથી વચગાળાનું ભરણપોષણ, રહેઠાણનું રક્ષણ અને સ્ત્રીધન પરત કરવા હુકમ ફરમાવવા નમ્ર વિનંતી છે.\n\nબિડાણ: લગ્ન પુરાવો, સ્ત્રીધન યાદી અને આવક-મિલકત સોગંદનામું.\n\nઅરજદારની સહી:\n${name} (${phone})`;
+      } else if (tpl === "family_divorce_13b") {
+        text = `તારીખ: ${today}\nસ્થળ: ${place}\n\nસમક્ષ,\nમાનનીય પ્રિન્સિપાલ જજ શ્રી, ફેમિલી કોર્ટ,\n${place}\n\nવિષય: હિન્દુ લગ્ન અધિનિયમ (HMA) 1955 ની કલમ 13B હેઠળ પરસ્પર સંમતિથી છૂટાછેડા (Mutual Consent Divorce) મેળવવા સંયુક્ત અરજી.\n\nઅરજદાર નં. 1: ${name} (મોબાઇલ: ${phone}), રહે. ${place}\nઅને\nઅરજદાર નં. 2: ${auth}, રહે. ${place}\n\nમાનનીય સાહેબ શ્રી,\n\nબંને અરજદારો સંયુક્ત રીતે નમ્ર અરજ કરે છે કે:\n1. લગ્ન અને અલગ રહેવાની વિગત: ${details}\n2. બંને પક્ષો છેલ્લા 1 વર્ષથી વધુ સમયથી અલગ રહે છે અને સાથે રહેવું શક્ય ન હોવાથી પરસ્પર સંમતિથી છૂટાછેડા લેવા સંમત થયા છે.\n3. બંને પક્ષ વચ્ચે ભરણપોષણ/એલિમની, સ્ત્રીધન પરત કરવા અને બાળકની કસ્ટડી/મુલાકાત અંગે સંપૂર્ણ લેખિત સમાધાન થઈ ગયું છે, તેથી Amardeep Singh v. Harveen Kaur (2017) ચુકાદા મુજબ 6 મહિનાનો રાહ જોવાનો સમય (Cooling-off Period) માફ કરીને છૂટાછેડાનું હુકમનામું (Decree) આપવા નમ્ર વિનંતી છે.\n\nઅરજદાર નં. 1: ${name}\nઅરજદાર નં. 2: ${auth}`;
+      } else if (tpl === "consumer_rera_notice") {
+        text = `Date: ${today}\nPlace: ${place}\nBY REGISTERED POST A.D. / EMAIL\n\nTo,\nThe Managing Director / Proprietor / Grievance Officer,\n${auth}, ${place}\n\nSubject: Statutory Legal Notice for Deficiency in Service / Unfair Trade Practice (CPA 2019) & Possession Delay Refund with Interest (RERA Sec 18)\n\nSir/Madam,\n\nI, ${name} (Mobile: ${phone}), residing at ${place}, hereby serve this formal notice upon you:\n\n1. Transaction / Booking / Policy Details & Amount Paid:\n${details}\n\n2. Despite receiving full/substantial consideration, you have failed to honour your contractual and statutory obligations within the stipulated timeline.\n3. Under Section 18 of RERA, 2016 (Newtech Promoters v. State of U.P., 2021 SC) and Sections 34 & 35 of the Consumer Protection Act, 2019, you are hereby called upon within 15 (fifteen) days of receipt of this notice to refund/settle the principal amount along with statutory interest and compensation, failing which I shall file formal proceedings before GujRERA / Consumer Disputes Redressal Commission (e-Daakhil) at your sole risk and cost.\n\nYours faithfully,\n${name}\nMobile: ${phone}`;
+      } else if (tpl === "tenant_injunction_notice") {
+        text = `તારીખ: ${today}\nસ્થળ: ${place}\n\nપ્રતિ,\n1) માનનીય પોલીસ ઇન્સ્પેક્ટર શ્રી (PI), ${place}\n2) મકાનમાલિક / મિલકત માલિક: ${auth}, ${place}\n\nવિષય: કાયદેસર સિવિલ કોર્ટ હુકમ વગર બળજબરીથી મિલકત ખાલી કરાવવા તથા પાણી-વીજળી જોડાણ કાપવાની ગેરકાયદે ધમકી સામે રક્ષણ (TPA Sec 106 & Krishna Ram Mahale SC ચુકાદો).\n\nમાનનીય સાહેબ શ્રી,\n\nહું, ${name} (મોબાઇલ: ${phone}), રહે. ${place}, નમ્ર રજૂઆત કરું છું કે:\n1. મિલકત અને ભાડા/કબજાની વિગત: ${details}\n2. સુપ્રીમ કોર્ટના Krishna Ram Mahale v. Shobha Venkat Rao (1989) ચુકાદા અને Transfer of Property Act કલમ 106 મુજબ સિવિલ કોર્ટના કાયદેસર હુકમ (Due Process of Law) વગર કોઈપણ ભાડૂઆત કે કબજેદારને બળજબરીથી બહાર કાઢી શકાય નહીં કે પાણી-વીજળીનું જોડાણ કાપી શકાય નહીં.\n3. માટે નમ્ર વિનંતી છે કે કાયદો હાથમાં લેતા અટકાવવા જરૂરી પોલીસ રક્ષણ આપવા અને સ્ટેશન ડાયરીમાં આ રજૂઆતની નોંધ લેવા કૃપા કરશો જી.\n\nઆપનો વિશ્વાસુ,\n${name}\nમોબાઇલ: ${phone}`;
       } else {
         text = `તારીખ: ${today}\nસ્થળ: ${place}\n\nપ્રતિ,\nમાનનીય પોલીસ અધિક્ષક શ્રી (SP) / પોલીસ કમિશનર શ્રી,\n${place}\n\nવિષય: ${auth} ખાતે ગેરકાયદે અટકાયત/હેરાનગતિ અંગે ફરિયાદ અને CCTV ફૂટેજ સુરક્ષિત રાખવા અરજી.\n\nમાનનીય સાહેબ શ્રી,\n\nહું ${name} (મોબાઇલ: ${phone}), રહે. ${place}, નમ્ર રજૂઆત કરું છું કે:\n1. વિગત: ${details}\n2. ભારતીય બંધારણના Article 21, 22(1) (Vihaan Kumar 2025) તથા BNSS Sec 35, 47 અને Gujarat Police Act Sec 147 મુજબ કાયદાની પ્રક્રિયા વિના કોઈપણ નાગરિકને હેરાન કે અટકાયત કરી શકાય નહીં.\n3. સુપ્રીમ કોર્ટના Paramvir Singh Saini (2020) ચુકાદા મુજબ ${auth} ના સંબંધિત તારીખ-સમયના CCTV ફૂટેજ તાત્કાલિક સુરક્ષિત (Preserve) રાખવા અને નિષ્પક્ષ તપાસ કરવા નમ્ર વિનંતી છે.\n\nઆપનો વિશ્વાસુ,\n${name}\nમોબાઇલ: ${phone}`;
       }
@@ -2418,7 +2656,7 @@ Place: ${place}`;
       const choice = await deferredInstallPrompt.userChoice;
       deferredInstallPrompt = null;
       document.getElementById("installBanner").classList.remove("show");
-      if (choice.outcome === "accepted") showToast("🎉 Samvidhan Shilp v3.3.0 APEX install thai gayu!");
+      if (choice.outcome === "accepted") showToast("🎉 Samvidhan Shilp v3.4.0 ULTRA APEX install thai gayu!");
     };
 
     document.getElementById("swReloadBtn").onclick = () => { if (waitingSW) waitingSW.postMessage({ type: "SKIP_WAITING" }); };

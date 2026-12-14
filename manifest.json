@@ -1,7 +1,7 @@
 {
-  "name": "Samvidhan Shilp AI v3.3.0 APEX PRO",
+  "name": "Samvidhan Shilp AI v3.4.0 ULTRA APEX PRO",
   "short_name": "Samvidhan Shilp",
-  "description": "4-Layer Citizen Empowerment PWA: Saral Saar, Live Dialogue Shield, PhD Judicial IRAC, Offline BSA 63 SHA-256 Evidence Hasher, 33 SC Rulings & 13 Deadlines",
+  "description": "Real-Time Streaming 4-Layer Citizen Legal Shield PWA: Saral Saar, Live Dialogue Shield, PhD Judicial IRAC, Offline BSA 63 SHA-256 Hasher, 66 Laws, 44 SC Rulings & 18 Deadlines",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",
@@ -46,7 +46,7 @@
     {
       "name": "Law Vault & Deadlines",
       "short_name": "Law Vault",
-      "description": "Offline 50 Laws, 33 SC Rulings & 13 Deadlines",
+      "description": "Offline 66 Laws, 44 SC Rulings & 18 Deadlines",
       "url": "./index.html?tab=vault",
       "icons": [
         {
@@ -59,7 +59,7 @@
     {
       "name": "Drafts & BSA 63 Hash",
       "short_name": "Drafts & Hash",
-      "description": "Offline Legal Drafts + BSA Sec 63(4)(c) SHA-256 Certificate",
+      "description": "10 Offline Legal Drafts + BSA Sec 63(4)(c) SHA-256 Certificate",
       "url": "./index.html?tab=drafts",
       "icons": [
         {
