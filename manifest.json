@@ -1,12 +1,11 @@
 {
-  "name": "Samvidhan Shilp AI v4.0.0 OMEGA APEX PRO",
-  "short_name": "Samvidhan Shilp",
-  "description": "Dual-Stream Parallel 4-Layer Citizen Legal Shield PWA: Saral Saar, Live Dialogue Shield, PhD Judicial IRAC, Offline BSA 63 SHA-256 Hasher, 74 Laws, 50 SC Rulings & 20 Deadlines",
+  "name": "Samvidhan Shilp v4.2.0",
+  "short_name": "Samvidhan",
+  "description": "Offline-First Citizen Legal Information & Preparedness PWA: Saral Saar, Dialogue Preparedness, Structured IRAC, Chunked BSA 63 SHA-256 Hasher, 78 Laws, 56 SC Rulings & 22 Deadlines",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
   "background_color": "#070c18",
   "theme_color": "#0b132b",
   "lang": "gu-IN",
@@ -20,13 +19,25 @@
       "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ],
   "shortcuts": [
@@ -46,7 +57,7 @@
     {
       "name": "Law Vault & Deadlines",
       "short_name": "Law Vault",
-      "description": "Offline 74 Laws, 50 SC Rulings & 20 Deadlines",
+      "description": "78 Verified Laws, 56 SC Rulings & Calendar Calculator",
       "url": "./index.html?tab=vault",
       "icons": [
         {
@@ -58,8 +69,8 @@
     },
     {
       "name": "Drafts & BSA 63 Hash",
-      "short_name": "Drafts & Hash",
-      "description": "12 Offline Legal Drafts + BSA Sec 63(4)(c) SHA-256 Certificate",
+      "short_name": "Drafts & 63",
+      "description": "14 Legal Draft Templates + Chunked SHA-256 Hasher",
       "url": "./index.html?tab=drafts",
       "icons": [
         {
