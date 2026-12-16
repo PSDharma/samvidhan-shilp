@@ -1,6 +1,6 @@
-/* Samvidhan Shilp v4.3.0 SOVEREIGN SHIELD PRO — Hardened Offline Service Worker */
+/* Samvidhan Shilp v5.0.0 APEX ZERO-CUTOFF PRO — Hardened Offline Service Worker */
 const CACHE_PREFIX = 'samvidhan-shilp-';
-const STATIC_CACHE = 'samvidhan-shilp-static-v4.3.0';
+const STATIC_CACHE = 'samvidhan-shilp-static-v5.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -31,7 +31,7 @@ async function isAuthenticAppShell(response) {
   if (!ct.includes('text/html')) return false;
   try {
     const html = await response.clone().text();
-    return html.includes('SAMVIDHAN_SHILP_SHELL_OK_V4_3');
+    return html.includes('SAMVIDHAN_SHILP_SHELL_OK_V5_0');
   } catch {
     return false;
   }

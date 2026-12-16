@@ -1,7 +1,7 @@
 {
-  "name": "Samvidhan Shilp v4.2.0",
+  "name": "Samvidhan Shilp v5.0.0",
   "short_name": "Samvidhan",
-  "description": "Offline-First Citizen Legal Information & Preparedness PWA: Saral Saar, Dialogue Preparedness, Structured IRAC, Chunked BSA 63 SHA-256 Hasher, 78 Laws, 56 SC Rulings & 22 Deadlines",
+  "description": "Omega Sovereign Dual-Stream Citizen Legal Information & Preparedness PWA: Saral Saar, Dialogue Preparedness, Structured IRAC, Chunked BSA 63 SHA-256 Hasher, 80 Built-In Laws, 56 SC Rulings & 22 Deadlines",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",
@@ -57,7 +57,7 @@
     {
       "name": "Law Vault & Deadlines",
       "short_name": "Law Vault",
-      "description": "78 Verified Laws, 56 SC Rulings & Calendar Calculator",
+      "description": "80 Verified Laws, 56 SC Rulings & Calendar Calculator",
       "url": "./index.html?tab=vault",
       "icons": [
         {
